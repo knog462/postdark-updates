@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.2.0/PostDark-0.2.0.zip",
-  "sha256": "74566ebb116e9ddebe788bfe676f0ffdc910b5f70e6c85ee897acd1b749953c7",
-  "notes": "Stories, importar cookies, proxy SOCKS5 com senha, identidade por perfil e atualizacao automatica."
+  "version": "0.3.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.0/PostDark-0.3.0.zip",
+  "sha256": "f47083c673ecc53d8bf6e470cafffe654cf1b02f9706154ea9f3c144e5390784",
+  "notes": "Gravacao inteligente: grave uma postagem a mao (botao Gravar no perfil) e o PostDark monta um fluxo automatico, com esperas aprendidas, avisos fechados sozinhos e autocorrecao quando um botao muda. Botao Testar fluxo (para antes de publicar)."
 }
