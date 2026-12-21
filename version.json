@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.0/PostDark-0.3.0.zip",
-  "sha256": "f47083c673ecc53d8bf6e470cafffe654cf1b02f9706154ea9f3c144e5390784",
-  "notes": "Gravacao inteligente: grave uma postagem a mao (botao Gravar no perfil) e o PostDark monta um fluxo automatico, com esperas aprendidas, avisos fechados sozinhos e autocorrecao quando um botao muda. Botao Testar fluxo (para antes de publicar)."
+  "version": "0.3.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.1/PostDark-0.3.1.zip",
+  "sha256": "c0fd314bf5a9d8ce8ca310729a30756f0bc626e42e4ad7baf226ac502127c61a",
+  "notes": "Gravacoes valem para todos os perfis: nova pagina Gravar na barra lateral. Grave uma vez com qualquer conta conectada e a gravacao serve para todos os perfis da rede, inclusive os futuros (o @ da conta vira o de cada perfil). Gravacao padrao por rede, testar com qualquer conta."
 }
