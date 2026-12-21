@@ -1,6 +1,6 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.6/PostDark-0.3.6.zip",
-  "sha256": "8d42948d5aa3689e65c257f24b7093b2d5309bf1f7e595627d4509021d909503",
-  "notes": "Segundo plano igual ao navegador visível (sem o sinal de janela sem tela). Legenda digitada tecla por tecla, como uma pessoa. Vídeo enviado pelo botão 'Selecionar do computador'. Pasta de vídeos por perfil: o app pega sozinho o próximo vídeo e nunca repete um vídeo já postado no perfil (reconhece pelo conteúdo, mesmo renomeado). Legenda opcional num .txt com o mesmo nome do vídeo."
+  "version": "0.3.7",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.7/PostDark-0.3.7.zip",
+  "sha256": "bc8acdf6b4399af7409227c86253a7ad4f824ff89eb3dc02e0ffd36d8c86de49",
+  "notes": "Postar agora e a publicação automática usam só a sua gravação do Instagram (aba Gravar), para todos os perfis. Se um botão mudar de nome ou de lugar, o app acha por outros jeitos, se corrige sozinho e salva a correção para todos os perfis. O publicador antigo foi removido. Mensagem clara quando o navegador é fechado no meio da postagem."
 }
