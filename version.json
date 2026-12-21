@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.2/PostDark-0.3.2.zip",
-  "sha256": "b86a6e37b3f767407cbbbcf063f359b76f981ba319794d45215d39f932e312ca",
-  "notes": "Gravacao: ajustes com base na primeira gravacao real do Instagram. Cliques sem efeito descartados, envio do video junto com Selecionar do computador, passo final no Compartilhar (Concluir clicado depois), sucesso pela frase Seu post foi compartilhado (pt/en/es). Gravacoes antigas sao refeitas sozinhas."
+  "version": "0.3.3",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.3/PostDark-0.3.3.zip",
+  "sha256": "4bf1d15e11f6294f5be81582c1c5ae9c912fa960d65331575452671e091e48b2",
+  "notes": "Gravacao: o teste acha o botao visivel quando o site tem botoes repetidos (ex.: Criar do Instagram). A autocorrecao nunca troca um jeito firme por um fragil e, quando so o caminho funciona, aprende o nome atual do botao."
 }
