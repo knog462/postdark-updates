@@ -1,6 +1,6 @@
 {
-  "version": "0.3.8",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.8/PostDark-0.3.8.zip",
-  "sha256": "c21cc3d7fa30d031b01cb2c91efc39a131e52a78f9d557a352c042da8f037c9f",
-  "notes": "Link do post: se o Instagram não mandar o link, o app pega o post mais novo do perfil (pulando os fixados). Capa opcional: uma imagem com o mesmo nome do vídeo na pasta (video1.jpg) vira a capa; post sem capa pula esse passo. Log mostra o andamento a cada 10 s enquanto o Instagram processa a publicação."
+  "version": "0.3.9",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.9/PostDark-0.3.9.zip",
+  "sha256": "ca06b26e54819b5db842fc39f42926db565048a6c28f2b8bc6185b125b95399b",
+  "notes": "Mouse humano do proprio Camoufox (curva de Bezier) mais lento e calmo; pausas aleatorias, mouse passeando pela tela, clique em ponto aleatorio do botao; digitacao tecla por tecla com erros corrigidos com Backspace; legenda sem espaco sobrando no fim."
 }
