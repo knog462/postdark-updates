@@ -1,0 +1,123 @@
+{
+  "versao": 2,
+  "urls": {
+    "home": "https://www.instagram.com/",
+    "login": "https://www.instagram.com/accounts/login/"
+  },
+  "sessao": {
+    "url_suspenso": ["/accounts/suspended"],
+    "url_desconectado": ["/accounts/login", "/challenge/", "/auth_platform/"],
+    "tela_login": [
+      "input[name='username']",
+      "input[name='email']",
+      "form#loginForm"
+    ],
+    "logado": [
+      "a[href*='/direct/inbox']",
+      "svg[aria-label='Página inicial']",
+      "svg[aria-label='Home']",
+      "svg[aria-label='Inicio']",
+      "svg[aria-label='Novo post']",
+      "svg[aria-label='New post']"
+    ],
+    "link_perfil": [
+      "a:has(img[alt*='foto do perfil' i])",
+      "a:has(img[alt*='profile picture' i])",
+      "a:has(img[alt*='foto del perfil' i])"
+    ]
+  },
+  "dismiss": {
+    "css": [],
+    "textos": [
+      "Recusar cookies opcionais", "Decline optional cookies", "Rechazar cookies opcionales",
+      "Agora não", "Not now", "Ahora no"
+    ]
+  },
+  "publicar": {
+    "dialogo": "div[role='dialog']",
+    "criar_direto": "https://www.instagram.com/create/select/",
+    "criar": {
+      "css": [
+        "svg[aria-label='Nova publicação']", "svg[aria-label='Novo post']",
+        "svg[aria-label='New post']", "svg[aria-label='Nueva publicación']"
+      ],
+      "textos": ["Criar", "Create", "Crear"]
+    },
+    "opcao_post": {
+      "css": ["svg[aria-label='Publicação']", "svg[aria-label='Post']", "svg[aria-label='Publicación']"],
+      "textos": ["Publicação", "Post", "Publicación"]
+    },
+    "input_arquivo": "div[role='dialog'] input[type='file']",
+    "selecionar_computador": {
+      "css": [],
+      "textos": ["Selecionar do computador", "Select from computer", "Seleccionar desde el ordenador", "Seleccionar del ordenador"]
+    },
+    "avisos": {
+      "css": [],
+      "textos": ["OK", "Ok", "Entendi", "Got it", "Entendido", "Aceptar"]
+    },
+    "botao_corte": {
+      "css": [
+        "svg[aria-label='Selecionar corte']", "svg[aria-label='Select crop']",
+        "svg[aria-label='Seleccionar recorte']", "svg[aria-label='Selecionar recorte']"
+      ],
+      "textos": []
+    },
+    "corte_original": {
+      "css": [],
+      "textos": ["Original"]
+    },
+    "avancar": {
+      "css": [],
+      "textos": ["Avançar", "Next", "Siguiente"]
+    },
+    "aba_capa": {
+      "css": [],
+      "textos": ["Foto de capa", "Capa", "Cover photo", "Cover", "Foto de portada", "Portada"]
+    },
+    "input_capa": "div[role='dialog'] input[type='file'][accept*='image']",
+    "legenda": [
+      "div[role='dialog'] div[contenteditable='true'][aria-label*='legenda' i]",
+      "div[role='dialog'] div[contenteditable='true'][aria-label*='caption' i]",
+      "div[role='dialog'] div[contenteditable='true'][aria-label*='pie de foto' i]",
+      "div[role='dialog'] div[contenteditable='true']"
+    ],
+    "localizacao": [
+      "div[role='dialog'] input[placeholder*='localização' i]",
+      "div[role='dialog'] input[placeholder*='location' i]",
+      "div[role='dialog'] input[placeholder*='ubicación' i]"
+    ],
+    "opcao_localizacao": [
+      "div[role='dialog'] [role='option']",
+      "div[role='dialog'] [role='listbox'] [role='button']",
+      "div[role='dialog'] [role='listbox'] div[role='button']"
+    ],
+    "compartilhar": {
+      "css": [],
+      "textos": ["Compartilhar", "Share", "Compartir"]
+    },
+    "compartilhando": ["Compartilhando", "Sharing", "Compartiendo"],
+    "sucesso": [
+      "Seu reel foi compartilhado", "Reel compartilhado", "Seu post foi compartilhado",
+      "Your reel has been shared", "Reel shared", "Your post has been shared",
+      "Se compartió tu reel", "Reel compartido", "Se compartió tu publicación"
+    ],
+    "erro_envio": [
+      "Não foi possível compartilhar", "couldn't be shared", "could not be shared",
+      "No se pudo compartir", "Algo deu errado", "Something went wrong", "Se produjo un error"
+    ],
+    "fechar": {
+      "css": ["div[role='dialog'] svg[aria-label='Fechar']", "div[role='dialog'] svg[aria-label='Close']",
+              "div[role='dialog'] svg[aria-label='Cerrar']", "svg[aria-label='Fechar']", "svg[aria-label='Close']",
+              "svg[aria-label='Cerrar']"],
+      "textos": []
+    },
+    "descartar": {
+      "css": [],
+      "textos": ["Descartar", "Discard", "Descartar"]
+    },
+    "api_configurar": ["/api/v1/media/configure", "configure_to_clips", "/media/configure"],
+    "link_post": ["a[href*='/reel/']", "a[href*='/p/']"],
+    "bloquear_urls": ["**/friendships/create/**", "**/friendships/*/follow/**", "**/web/friendships/**"]
+  }
+}
