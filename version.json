@@ -1,6 +1,6 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.5/PostDark-0.3.5.zip",
-  "sha256": "3a9ffafd8730f5896896d66651091c58dd2a62526e13671ad4ba6b2ce3d08b6c",
-  "notes": "Gravacao: o PostDark guarda o nome que o navegador da a cada botao e os pedacos do nome (icone, texto), entao acha botoes de menus que abrem com o mouse (ex.: Criar do Instagram). Sem correcoes falsas quando um botao habilita no meio da busca. Gravacoes antigas sao refeitas sozinhas."
+  "version": "0.3.6",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.6/PostDark-0.3.6.zip",
+  "sha256": "8d42948d5aa3689e65c257f24b7093b2d5309bf1f7e595627d4509021d909503",
+  "notes": "Segundo plano igual ao navegador visível (sem o sinal de janela sem tela). Legenda digitada tecla por tecla, como uma pessoa. Vídeo enviado pelo botão 'Selecionar do computador'. Pasta de vídeos por perfil: o app pega sozinho o próximo vídeo e nunca repete um vídeo já postado no perfil (reconhece pelo conteúdo, mesmo renomeado). Legenda opcional num .txt com o mesmo nome do vídeo."
 }
