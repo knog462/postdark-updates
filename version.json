@@ -1,6 +1,6 @@
 {
-  "version": "0.3.7",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.7/PostDark-0.3.7.zip",
-  "sha256": "bc8acdf6b4399af7409227c86253a7ad4f824ff89eb3dc02e0ffd36d8c86de49",
-  "notes": "Postar agora e a publicação automática usam só a sua gravação do Instagram (aba Gravar), para todos os perfis. Se um botão mudar de nome ou de lugar, o app acha por outros jeitos, se corrige sozinho e salva a correção para todos os perfis. O publicador antigo foi removido. Mensagem clara quando o navegador é fechado no meio da postagem."
+  "version": "0.3.8",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.8/PostDark-0.3.8.zip",
+  "sha256": "c21cc3d7fa30d031b01cb2c91efc39a131e52a78f9d557a352c042da8f037c9f",
+  "notes": "Link do post: se o Instagram não mandar o link, o app pega o post mais novo do perfil (pulando os fixados). Capa opcional: uma imagem com o mesmo nome do vídeo na pasta (video1.jpg) vira a capa; post sem capa pula esse passo. Log mostra o andamento a cada 10 s enquanto o Instagram processa a publicação."
 }
