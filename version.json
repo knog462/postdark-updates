@@ -1,6 +1,6 @@
 {
-  "version": "0.3.4",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.4/PostDark-0.3.4.zip",
-  "sha256": "8817d3e24aa1536e6a85c1a059a44d136d0b0109cccf801472b8b957acbf4f69",
-  "notes": "Atualizador: nao falha mais quando o antivirus do Windows segura os arquivos recem-baixados (espera e tenta de novo). Inclui as melhorias de gravacao da 0.3.3."
+  "version": "0.3.5",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.5/PostDark-0.3.5.zip",
+  "sha256": "3a9ffafd8730f5896896d66651091c58dd2a62526e13671ad4ba6b2ce3d08b6c",
+  "notes": "Gravacao: o PostDark guarda o nome que o navegador da a cada botao e os pedacos do nome (icone, texto), entao acha botoes de menus que abrem com o mouse (ex.: Criar do Instagram). Sem correcoes falsas quando um botao habilita no meio da busca. Gravacoes antigas sao refeitas sozinhas."
 }
