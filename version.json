@@ -1,6 +1,6 @@
 {
-  "version": "0.3.3",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.3/PostDark-0.3.3.zip",
-  "sha256": "4bf1d15e11f6294f5be81582c1c5ae9c912fa960d65331575452671e091e48b2",
-  "notes": "Gravacao: o teste acha o botao visivel quando o site tem botoes repetidos (ex.: Criar do Instagram). A autocorrecao nunca troca um jeito firme por um fragil e, quando so o caminho funciona, aprende o nome atual do botao."
+  "version": "0.3.4",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.4/PostDark-0.3.4.zip",
+  "sha256": "8817d3e24aa1536e6a85c1a059a44d136d0b0109cccf801472b8b957acbf4f69",
+  "notes": "Atualizador: nao falha mais quando o antivirus do Windows segura os arquivos recem-baixados (espera e tenta de novo). Inclui as melhorias de gravacao da 0.3.3."
 }
