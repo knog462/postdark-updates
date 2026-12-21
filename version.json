@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "url": "",
-  "sha256": "",
-  "notes": "Primeira versao do PostDark."
+  "version": "0.2.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.2.0/PostDark-0.2.0.zip",
+  "sha256": "74566ebb116e9ddebe788bfe676f0ffdc910b5f70e6c85ee897acd1b749953c7",
+  "notes": "Stories, importar cookies, proxy SOCKS5 com senha, identidade por perfil e atualizacao automatica."
 }
