@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.6.0/PostDark-0.6.0.zip",
-  "sha256": "337246e0986d7ccd5f9a3b701a2380c1e2cc4befa141e8b5d13aed87f483f5a1",
-  "notes": "- Rolar o mouse em cima de um campo não muda mais o valor: só rola a página. Vale para o app inteiro.\n- Nova legenda por IA: cada post ganha a sua própria legenda. Escolha em cada perfil, na aba Publicação: modelo fixo (como antes), IA no estilo das suas legendas base ou IA que assiste ao vídeo.\n- As legendas aparecem na fila antes de postar, e dá para mudar ou pedir outra.\n- Se a IA falhar, o post sai com o modelo reserva do perfil.\n- Para usar, coloque a chave do Groq e/ou do Gemini em Configurações > Legendas por IA."
+  "version": "0.7.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.7.0/PostDark-0.7.0.zip",
+  "sha256": "42b02ffac1aec5a52a09114d2cf9bb32bfd3d52bdbed9701e055a3dff6a3895c",
+  "notes": "Interface nova, em preto e vermelho.\n\n- Perfis: ícones mostram quais redes estão conectadas em cada navegador (por enquanto só o Instagram posta)\n- Dentro do perfil: fila com a capa dos vídeos e edição ao lado; abas Horários, Legendas, Stories, Conta e proxy, Logs e Notas\n- Análise: aba nova com o que saiu, falhou e ainda vai sair, geral e de cada perfil, post por post\n- Configurações: um assunto de cada vez, com a Gravação lá dentro\n- Avisa antes de perder mudanças que não foram salvas"
 }
