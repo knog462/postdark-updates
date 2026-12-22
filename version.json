@@ -1,6 +1,6 @@
 {
-  "version": "0.4.6",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.6/PostDark-0.4.6.zip",
-  "sha256": "c237877055ce91bce9dbb6362d90c1d99200c5eb056d81f6096a576475e27fdc",
-  "notes": "Fingerprint mais coerente nos perfis novos. Tela Identidade: mostra e testa o computador que os sites veem em cada perfil. Backup dos perfis com senha (exportar, importar e automático todo dia). Perfil excluído fica 30 dias na Lixeira."
+  "version": "0.4.7",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.7/PostDark-0.4.7.zip",
+  "sha256": "50fe73d437d5716711e1fe165500aae30a31fcafb4b8bea683a063d49faebe9d",
+  "notes": "Ritmo das postagens: o intervalo entre posts agora varia sozinho (até 30% a mais) e cada perfil tem um horário permitido. Atenção: o padrão é das 08:00 às 23:00; para mudar, abra o perfil, aba Publicação. A tela do perfil mostra quando sai o próximo post."
 }
