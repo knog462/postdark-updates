@@ -1,6 +1,6 @@
 {
-  "version": "0.4.7",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.7/PostDark-0.4.7.zip",
-  "sha256": "50fe73d437d5716711e1fe165500aae30a31fcafb4b8bea683a063d49faebe9d",
-  "notes": "Ritmo das postagens: o intervalo entre posts agora varia sozinho (até 30% a mais) e cada perfil tem um horário permitido. Atenção: o padrão é das 08:00 às 23:00; para mudar, abra o perfil, aba Publicação. A tela do perfil mostra quando sai o próximo post."
+  "version": "0.4.8",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.8/PostDark-0.4.8.zip",
+  "sha256": "c159d584d9bce349c2da7ff22ca92f462e19f216aa62cde8d2699bcaf58f1478",
+  "notes": "- Horários gerais: escolha em Configurações os horários que valem para todos os perfis (já vem com 09, 12, 14, 18, 20 e 22h). Cada perfil sai alguns minutos antes ou depois.\n- Cada perfil pode usar os horários gerais, horários só dele ou postar por intervalo, como antes.\n- A fila mostra quando cada vídeo vai sair.\n- Botão do lápis na fila: legenda própria e dia e hora só daquele post.\n- A Pasta de Vídeos já mostra na fila os vídeos do dia inteiro, e o que você apaga da fila não volta sozinho.\n- Atenção: ao atualizar, todos os perfis passam a usar os horários gerais. Para usar os 6 horários, coloque 6 em \"Posts por Dia\"."
 }
