@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.1/PostDark-0.4.1.zip",
-  "sha256": "0c2bd519ff6f788fbdbe0c651ca76797db063eca4cb0a21c3fbf936d77925678",
-  "notes": "Corrige o plano B que abria instagram.com/create/select/ (um perfil de alguem). Menu novo do Instagram: se o botao Criar nao existe e o Postar ja esta no menu, o passo e pulado. Clique pelo lugar gravado so quando ali ha um botao parecido (nunca post do feed) e aprende o nome novo do botao. Diagnostico com print quando nao acha um botao."
+  "version": "0.4.2",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.2/PostDark-0.4.2.zip",
+  "sha256": "5557c34cb2cbe713b9fea1a7d8b90b7012bd3569d009df1559778551ea99b9b7",
+  "notes": "Corrige posts publicados marcados como falha: o botao Concluir, a resposta do Instagram ou o post novo no perfil agora confirmam a publicacao. Erro do Instagram na tela da falha na hora. A mensagem de falha avisa para conferir o perfil antes de reenviar."
 }
