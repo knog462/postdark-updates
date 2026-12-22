@@ -1,6 +1,6 @@
 {
-  "version": "0.4.9",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.9/PostDark-0.4.9.zip",
-  "sha256": "ce615976de20f56c4e0f42895e89df53f69489d93321597cd9e959a697069ac9",
-  "notes": "- O PostDark continua postando os agendados com a janela fechada: ele fica só num ícone perto do relógio, gastando pouca memória e processador.\n- Clique no ícone para abrir a janela de novo. Para fechar de verdade, clique com o botão direito e escolha Sair.\n- Abrir o atalho com o app já aberto mostra a mesma janela, em vez de abrir um segundo PostDark.\n- Para voltar ao jeito antigo, desligue \"Continuar postando ao fechar a janela\" em Configurações."
+  "version": "0.5.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.5.0/PostDark-0.5.0.zip",
+  "sha256": "02e4222572bcdf194631946fdc22c807513f0ee31a1c7764de127004053907db",
+  "notes": "- Horários de postagem agora são clicáveis: \"+ Adicionar horário\" para incluir, clique no horário para trocar e no X para tirar. A ordem se arruma sozinha e cada mudança já fica salva.\n- O app avisa quando um perfil tem \"Posts por Dia\" menor que a quantidade de horários, com um botão para ajustar todos de uma vez.\n- \"Horários só deste perfil\" funciona do mesmo jeito e já começa com os horários gerais."
 }
