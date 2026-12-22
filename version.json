@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.2/PostDark-0.4.2.zip",
-  "sha256": "5557c34cb2cbe713b9fea1a7d8b90b7012bd3569d009df1559778551ea99b9b7",
-  "notes": "Corrige posts publicados marcados como falha: o botao Concluir, a resposta do Instagram ou o post novo no perfil agora confirmam a publicacao. Erro do Instagram na tela da falha na hora. A mensagem de falha avisa para conferir o perfil antes de reenviar."
+  "version": "0.4.3",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.3/PostDark-0.4.3.zip",
+  "sha256": "90bc0776103dfe25d8beb694067eac1c560806ae8d881c3ff8830ac9d1de7a32",
+  "notes": "Abre o Instagram uma vez so, direto no perfil conectado: a conferencia da sessao abre o perfil e a gravacao nao recarrega o Instagram. Economiza tempo e proxy."
 }
