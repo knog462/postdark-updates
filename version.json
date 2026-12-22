@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.3/PostDark-0.4.3.zip",
-  "sha256": "90bc0776103dfe25d8beb694067eac1c560806ae8d881c3ff8830ac9d1de7a32",
-  "notes": "Abre o Instagram uma vez so, direto no perfil conectado: a conferencia da sessao abre o perfil e a gravacao nao recarrega o Instagram. Economiza tempo e proxy."
+  "version": "0.4.4",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.4/PostDark-0.4.4.zip",
+  "sha256": "9784d4a0e086be6206899f27d69f84b60b5f4a8b3810cf065de4c4ee347d5c1b",
+  "notes": "Novo: Consertar gravacao. Se um botao mudar, o app para no passo e grava so o seu clique, sem refazer a gravacao. Tambem da para adicionar um passo, tirar um passo e desfazer a ultima mudanca. Nada e publicado durante o conserto."
 }
