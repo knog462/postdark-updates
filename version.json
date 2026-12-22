@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.5.0/PostDark-0.5.0.zip",
-  "sha256": "02e4222572bcdf194631946fdc22c807513f0ee31a1c7764de127004053907db",
-  "notes": "- Horários de postagem agora são clicáveis: \"+ Adicionar horário\" para incluir, clique no horário para trocar e no X para tirar. A ordem se arruma sozinha e cada mudança já fica salva.\n- O app avisa quando um perfil tem \"Posts por Dia\" menor que a quantidade de horários, com um botão para ajustar todos de uma vez.\n- \"Horários só deste perfil\" funciona do mesmo jeito e já começa com os horários gerais."
+  "version": "0.5.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.5.1/PostDark-0.5.1.zip",
+  "sha256": "e6eccfc4c0dd90fa5f09045d41bc60a868d80a83a236dcd1fdf7ed65af572281",
+  "notes": "- Novo botão \"Status do navegador\" na barra do topo: escudo verde, amarelo ou vermelho. Mostra o navegador, a localização, a placa de vídeo, os perfis isolados, o motor de automação, a gravação, a publicação automática e o espaço no disco.\n- \"Testar abrindo\" abre o navegador escondido, sem usar nenhum perfil, para provar que ele funciona.\n- Mensagem clara quando a janela do navegador é fechada antes de o post começar.\n- Reinstalar o navegador agora espera os posts terminarem e pausa o agendador durante a troca."
 }
