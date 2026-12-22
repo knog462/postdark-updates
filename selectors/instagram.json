@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -45,7 +45,6 @@
   },
   "publicar": {
     "dialogo": "div[role='dialog']",
-    "criar_direto": "https://www.instagram.com/create/select/",
     "criar": {
       "css": [
         "svg[aria-label='Nova publicação']",
@@ -236,7 +235,8 @@
         "a:has(svg[aria-label='New post'])",
         "a:has(svg[aria-label='Nueva publicación'])"
       ],
-      "endereco_direto": "https://www.instagram.com/create/select/"
+      "endereco_direto": "",
+      "_endereco_direto": "Endereço que abre direto a criação de post (plano B). Vazio = desligado. instagram.com/create/select/ NÃO serve: abre o perfil de alguém."
     },
     "opcao_post": {
       "dialogo": false,

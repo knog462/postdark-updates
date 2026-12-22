@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.0/PostDark-0.4.0.zip",
-  "sha256": "3fd7e900de3caea07908952c14a2d9a4f9c817096bb0adfb0a0b1bc36166a324",
-  "notes": "Postagem mais forte: o app reconhece em que tela da criacao esta e pula ou avanca telas sozinho; confere se o clique em Avancar mudou a tela; acha Avancar/Compartilhar pelo canto da janela; lista fixa de botoes (pt/en/es) como reserva da gravacao, atualizada pelo GitHub; planos B (abrir criar post direto, colar legenda). Nao clica em Compartilhar duas vezes."
+  "version": "0.4.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.1/PostDark-0.4.1.zip",
+  "sha256": "0c2bd519ff6f788fbdbe0c651ca76797db063eca4cb0a21c3fbf936d77925678",
+  "notes": "Corrige o plano B que abria instagram.com/create/select/ (um perfil de alguem). Menu novo do Instagram: se o botao Criar nao existe e o Postar ja esta no menu, o passo e pulado. Clique pelo lugar gravado so quando ali ha um botao parecido (nunca post do feed) e aprende o nome novo do botao. Diagnostico com print quando nao acha um botao."
 }
