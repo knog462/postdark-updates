@@ -1,6 +1,6 @@
 {
-  "version": "0.4.5",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.5/PostDark-0.4.5.zip",
-  "sha256": "3dc41bb1c5795820320522d640e22d902282502c4d40d5d57538cfa12a0d658b",
-  "notes": "Vários navegadores ao mesmo tempo: em Configurações você escolhe quantos perfis postam juntos e quantos navegadores pode abrir à mão. O botão Navegador reabre as abas da última vez. Aviso de perfil sem proxy ou com proxy repetido."
+  "version": "0.4.6",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.6/PostDark-0.4.6.zip",
+  "sha256": "c237877055ce91bce9dbb6362d90c1d99200c5eb056d81f6096a576475e27fdc",
+  "notes": "Fingerprint mais coerente nos perfis novos. Tela Identidade: mostra e testa o computador que os sites veem em cada perfil. Backup dos perfis com senha (exportar, importar e automático todo dia). Perfil excluído fica 30 dias na Lixeira."
 }
