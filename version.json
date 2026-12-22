@@ -1,6 +1,6 @@
 {
-  "version": "0.4.8",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.8/PostDark-0.4.8.zip",
-  "sha256": "c159d584d9bce349c2da7ff22ca92f462e19f216aa62cde8d2699bcaf58f1478",
-  "notes": "- Horários gerais: escolha em Configurações os horários que valem para todos os perfis (já vem com 09, 12, 14, 18, 20 e 22h). Cada perfil sai alguns minutos antes ou depois.\n- Cada perfil pode usar os horários gerais, horários só dele ou postar por intervalo, como antes.\n- A fila mostra quando cada vídeo vai sair.\n- Botão do lápis na fila: legenda própria e dia e hora só daquele post.\n- A Pasta de Vídeos já mostra na fila os vídeos do dia inteiro, e o que você apaga da fila não volta sozinho.\n- Atenção: ao atualizar, todos os perfis passam a usar os horários gerais. Para usar os 6 horários, coloque 6 em \"Posts por Dia\"."
+  "version": "0.4.9",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.9/PostDark-0.4.9.zip",
+  "sha256": "ce615976de20f56c4e0f42895e89df53f69489d93321597cd9e959a697069ac9",
+  "notes": "- O PostDark continua postando os agendados com a janela fechada: ele fica só num ícone perto do relógio, gastando pouca memória e processador.\n- Clique no ícone para abrir a janela de novo. Para fechar de verdade, clique com o botão direito e escolha Sair.\n- Abrir o atalho com o app já aberto mostra a mesma janela, em vez de abrir um segundo PostDark.\n- Para voltar ao jeito antigo, desligue \"Continuar postando ao fechar a janela\" em Configurações."
 }
