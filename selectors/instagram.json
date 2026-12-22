@@ -1,12 +1,18 @@
 {
-  "versao": 2,
+  "versao": 3,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
   },
   "sessao": {
-    "url_suspenso": ["/accounts/suspended"],
-    "url_desconectado": ["/accounts/login", "/challenge/", "/auth_platform/"],
+    "url_suspenso": [
+      "/accounts/suspended"
+    ],
+    "url_desconectado": [
+      "/accounts/login",
+      "/challenge/",
+      "/auth_platform/"
+    ],
     "tela_login": [
       "input[name='username']",
       "input[name='email']",
@@ -29,8 +35,12 @@
   "dismiss": {
     "css": [],
     "textos": [
-      "Recusar cookies opcionais", "Decline optional cookies", "Rechazar cookies opcionales",
-      "Agora não", "Not now", "Ahora no"
+      "Recusar cookies opcionais",
+      "Decline optional cookies",
+      "Rechazar cookies opcionales",
+      "Agora não",
+      "Not now",
+      "Ahora no"
     ]
   },
   "publicar": {
@@ -38,42 +48,83 @@
     "criar_direto": "https://www.instagram.com/create/select/",
     "criar": {
       "css": [
-        "svg[aria-label='Nova publicação']", "svg[aria-label='Novo post']",
-        "svg[aria-label='New post']", "svg[aria-label='Nueva publicación']"
+        "svg[aria-label='Nova publicação']",
+        "svg[aria-label='Novo post']",
+        "svg[aria-label='New post']",
+        "svg[aria-label='Nueva publicación']"
       ],
-      "textos": ["Criar", "Create", "Crear"]
+      "textos": [
+        "Criar",
+        "Create",
+        "Crear"
+      ]
     },
     "opcao_post": {
-      "css": ["svg[aria-label='Publicação']", "svg[aria-label='Post']", "svg[aria-label='Publicación']"],
-      "textos": ["Publicação", "Post", "Publicación"]
+      "css": [
+        "svg[aria-label='Publicação']",
+        "svg[aria-label='Post']",
+        "svg[aria-label='Publicación']"
+      ],
+      "textos": [
+        "Publicação",
+        "Post",
+        "Publicación"
+      ]
     },
     "input_arquivo": "div[role='dialog'] input[type='file']",
     "selecionar_computador": {
       "css": [],
-      "textos": ["Selecionar do computador", "Select from computer", "Seleccionar desde el ordenador", "Seleccionar del ordenador"]
+      "textos": [
+        "Selecionar do computador",
+        "Select from computer",
+        "Seleccionar desde el ordenador",
+        "Seleccionar del ordenador"
+      ]
     },
     "avisos": {
       "css": [],
-      "textos": ["OK", "Ok", "Entendi", "Got it", "Entendido", "Aceptar"]
+      "textos": [
+        "OK",
+        "Ok",
+        "Entendi",
+        "Got it",
+        "Entendido",
+        "Aceptar"
+      ]
     },
     "botao_corte": {
       "css": [
-        "svg[aria-label='Selecionar corte']", "svg[aria-label='Select crop']",
-        "svg[aria-label='Seleccionar recorte']", "svg[aria-label='Selecionar recorte']"
+        "svg[aria-label='Selecionar corte']",
+        "svg[aria-label='Select crop']",
+        "svg[aria-label='Seleccionar recorte']",
+        "svg[aria-label='Selecionar recorte']"
       ],
       "textos": []
     },
     "corte_original": {
       "css": [],
-      "textos": ["Original"]
+      "textos": [
+        "Original"
+      ]
     },
     "avancar": {
       "css": [],
-      "textos": ["Avançar", "Next", "Siguiente"]
+      "textos": [
+        "Avançar",
+        "Next",
+        "Siguiente"
+      ]
     },
     "aba_capa": {
       "css": [],
-      "textos": ["Foto de capa", "Capa", "Cover photo", "Cover", "Foto de portada", "Portada"]
+      "textos": [
+        "Foto de capa",
+        "Capa",
+        "Cover photo",
+        "Cover",
+        "Foto de portada",
+        "Portada"
+      ]
     },
     "input_capa": "div[role='dialog'] input[type='file'][accept*='image']",
     "legenda": [
@@ -94,30 +145,270 @@
     ],
     "compartilhar": {
       "css": [],
-      "textos": ["Compartilhar", "Share", "Compartir"]
+      "textos": [
+        "Compartilhar",
+        "Share",
+        "Compartir"
+      ]
     },
-    "compartilhando": ["Compartilhando", "Sharing", "Compartiendo"],
+    "compartilhando": [
+      "Compartilhando",
+      "Sharing",
+      "Compartiendo"
+    ],
     "sucesso": [
-      "Seu reel foi compartilhado", "Reel compartilhado", "Seu post foi compartilhado",
-      "Your reel has been shared", "Reel shared", "Your post has been shared",
-      "Se compartió tu reel", "Reel compartido", "Se compartió tu publicación"
+      "Seu reel foi compartilhado",
+      "Reel compartilhado",
+      "Seu post foi compartilhado",
+      "Your reel has been shared",
+      "Reel shared",
+      "Your post has been shared",
+      "Se compartió tu reel",
+      "Reel compartido",
+      "Se compartió tu publicación"
     ],
     "erro_envio": [
-      "Não foi possível compartilhar", "couldn't be shared", "could not be shared",
-      "No se pudo compartir", "Algo deu errado", "Something went wrong", "Se produjo un error"
+      "Não foi possível compartilhar",
+      "couldn't be shared",
+      "could not be shared",
+      "No se pudo compartir",
+      "Algo deu errado",
+      "Something went wrong",
+      "Se produjo un error"
     ],
     "fechar": {
-      "css": ["div[role='dialog'] svg[aria-label='Fechar']", "div[role='dialog'] svg[aria-label='Close']",
-              "div[role='dialog'] svg[aria-label='Cerrar']", "svg[aria-label='Fechar']", "svg[aria-label='Close']",
-              "svg[aria-label='Cerrar']"],
+      "css": [
+        "div[role='dialog'] svg[aria-label='Fechar']",
+        "div[role='dialog'] svg[aria-label='Close']",
+        "div[role='dialog'] svg[aria-label='Cerrar']",
+        "svg[aria-label='Fechar']",
+        "svg[aria-label='Close']",
+        "svg[aria-label='Cerrar']"
+      ],
       "textos": []
     },
     "descartar": {
       "css": [],
-      "textos": ["Descartar", "Discard", "Descartar"]
+      "textos": [
+        "Descartar",
+        "Discard",
+        "Descartar"
+      ]
     },
-    "api_configurar": ["/api/v1/media/configure", "configure_to_clips", "/media/configure"],
-    "link_post": ["a[href*='/reel/']", "a[href*='/p/']"],
-    "bloquear_urls": ["**/friendships/create/**", "**/friendships/*/follow/**", "**/web/friendships/**"]
+    "api_configurar": [
+      "/api/v1/media/configure",
+      "configure_to_clips",
+      "/media/configure"
+    ],
+    "link_post": [
+      "a[href*='/reel/']",
+      "a[href*='/p/']"
+    ],
+    "bloquear_urls": [
+      "**/friendships/create/**",
+      "**/friendships/*/follow/**",
+      "**/web/friendships/**"
+    ]
+  },
+  "passos": {
+    "_explicacao": "Lista fixa de botões, usada como RESERVA quando o jeito gravado não acha o botão. Cada tipo de passo: papéis (button, link...), nomes em pt/en/es e seletores css. Pode ser atualizada pelo GitHub sem nova versão do app.",
+    "criar": {
+      "dialogo": false,
+      "papeis": [
+        "link",
+        "button"
+      ],
+      "nomes": [
+        "Criar",
+        "Novo post",
+        "Nova publicação",
+        "Novo post Criar",
+        "Create",
+        "New post",
+        "New post Create",
+        "Crear",
+        "Nueva publicación",
+        "Nueva publicación Crear"
+      ],
+      "css": [
+        "a:has(svg[aria-label='Novo post'])",
+        "a:has(svg[aria-label='Nova publicação'])",
+        "a:has(svg[aria-label='New post'])",
+        "a:has(svg[aria-label='Nueva publicación'])"
+      ],
+      "endereco_direto": "https://www.instagram.com/create/select/"
+    },
+    "opcao_post": {
+      "dialogo": false,
+      "papeis": [
+        "link",
+        "menuitem",
+        "button"
+      ],
+      "nomes": [
+        "Postar",
+        "Post",
+        "Publicação",
+        "Postar Postar",
+        "Post Post",
+        "Publicación",
+        "Publicación Publicación"
+      ],
+      "css": [
+        "a:has(svg[aria-label='Postar'])",
+        "a:has(svg[aria-label='Post'])",
+        "a:has(svg[aria-label='Publicação'])",
+        "a:has(svg[aria-label='Publicación'])"
+      ]
+    },
+    "selecionar_computador": {
+      "dialogo": true,
+      "papeis": [
+        "button"
+      ],
+      "nomes": [
+        "Selecionar do computador",
+        "Selecionar no computador",
+        "Select from computer",
+        "Seleccionar desde el ordenador",
+        "Seleccionar del ordenador",
+        "Seleccionar desde la computadora"
+      ],
+      "css": []
+    },
+    "input_video": {
+      "dialogo": true,
+      "papeis": [],
+      "nomes": [],
+      "css": [
+        "[role=dialog] input[type=file][accept*=video]",
+        "[role=dialog] input[type=file]",
+        "form[enctype] input[type=file]",
+        "input[type=file]"
+      ]
+    },
+    "botao_corte": {
+      "dialogo": true,
+      "papeis": [
+        "button"
+      ],
+      "nomes": [
+        "Selecionar corte",
+        "Selecionar recorte",
+        "Select crop",
+        "Seleccionar recorte"
+      ],
+      "css": [
+        "[role=dialog] [role=button]:has(svg[aria-label='Selecionar corte'])",
+        "[role=dialog] [role=button]:has(svg[aria-label='Select crop'])",
+        "[role=dialog] [role=button]:has(svg[aria-label='Seleccionar recorte'])"
+      ]
+    },
+    "corte_original": {
+      "dialogo": true,
+      "papeis": [
+        "button"
+      ],
+      "nomes": [
+        "Original",
+        "Original Ícone de contorno de foto",
+        "Original Photo outline icon",
+        "Original Icono de contorno de foto"
+      ],
+      "css": []
+    },
+    "avancar": {
+      "dialogo": true,
+      "papeis": [
+        "button"
+      ],
+      "nomes": [
+        "Avançar",
+        "Next",
+        "Siguiente"
+      ],
+      "css": []
+    },
+    "aba_capa": {
+      "dialogo": true,
+      "papeis": [
+        "button",
+        "tab"
+      ],
+      "nomes": [
+        "Foto de capa",
+        "Capa",
+        "Cover photo",
+        "Cover",
+        "Foto de portada",
+        "Portada"
+      ],
+      "css": []
+    },
+    "input_capa": {
+      "dialogo": true,
+      "papeis": [],
+      "nomes": [],
+      "css": [
+        "[role=dialog] input[type=file][accept*=image]"
+      ]
+    },
+    "legenda": {
+      "dialogo": true,
+      "papeis": [
+        "textbox"
+      ],
+      "nomes": [
+        "Adicione uma legenda...",
+        "Escreva uma legenda...",
+        "Write a caption...",
+        "Add a caption...",
+        "Escribe un pie de foto o video...",
+        "Escribe un pie de foto..."
+      ],
+      "css": [
+        "[role=dialog] [contenteditable=true][aria-label*='legenda' i]",
+        "[role=dialog] [contenteditable=true][aria-label*='caption' i]",
+        "[role=dialog] [contenteditable=true][aria-label*='pie de foto' i]",
+        "[role=dialog] [contenteditable=true]"
+      ]
+    },
+    "compartilhar": {
+      "dialogo": true,
+      "papeis": [
+        "button"
+      ],
+      "nomes": [
+        "Compartilhar",
+        "Share",
+        "Compartir"
+      ],
+      "css": []
+    }
+  },
+  "fechar_avisos": {
+    "_explicacao": "Botões que só fecham avisos e podem ser clicados a qualquer momento. NUNCA coloque aqui Descartar/Discard (descarta o post).",
+    "textos": [
+      "Agora não",
+      "Not now",
+      "Ahora no",
+      "OK",
+      "Ok",
+      "Entendi",
+      "Got it",
+      "Entendido",
+      "Aceptar",
+      "Dispensar",
+      "Dismiss",
+      "Pular",
+      "Skip",
+      "Omitir",
+      "Recusar cookies opcionais",
+      "Decline optional cookies",
+      "Rechazar cookies opcionales",
+      "Permitir somente cookies essenciais",
+      "Only allow essential cookies",
+      "Permitir solo cookies necesarias"
+    ]
   }
 }

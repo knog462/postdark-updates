@@ -1,6 +1,6 @@
 {
-  "version": "0.3.9",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.3.9/PostDark-0.3.9.zip",
-  "sha256": "ca06b26e54819b5db842fc39f42926db565048a6c28f2b8bc6185b125b95399b",
-  "notes": "Mouse humano do proprio Camoufox (curva de Bezier) mais lento e calmo; pausas aleatorias, mouse passeando pela tela, clique em ponto aleatorio do botao; digitacao tecla por tecla com erros corrigidos com Backspace; legenda sem espaco sobrando no fim."
+  "version": "0.4.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.4.0/PostDark-0.4.0.zip",
+  "sha256": "3fd7e900de3caea07908952c14a2d9a4f9c817096bb0adfb0a0b1bc36166a324",
+  "notes": "Postagem mais forte: o app reconhece em que tela da criacao esta e pula ou avanca telas sozinho; confere se o clique em Avancar mudou a tela; acha Avancar/Compartilhar pelo canto da janela; lista fixa de botoes (pt/en/es) como reserva da gravacao, atualizada pelo GitHub; planos B (abrir criar post direto, colar legenda). Nao clica em Compartilhar duas vezes."
 }
