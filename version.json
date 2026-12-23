@@ -1,6 +1,6 @@
 {
-  "version": "0.9.2",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.2/PostDark-0.9.2.zip",
-  "sha256": "5913ff49d61913103fdf51688281a9fa803229d85884bfa5c440c249172fd3e0",
-  "notes": "Monitor mais claro, com o perfil inteiro e estoque de vídeos.\n\n- A aba Vídeos abre só com o que passou na regra, e a regra aparece escrita em cima. O resto fica em Tudo que vi\n- Vídeo baixado mostra uma cena do próprio vídeo, para reconhecer mesmo quando a conta repete a capa\n- Novo em O que baixar > Vídeos de quando: O perfil inteiro lê todos os vídeos da conta uma vez\n- Novo em O que baixar > Quanto baixar: com Estoque, deixa uma quantidade pronta, guarda o resto e baixa mais conforme você usa"
+  "version": "0.9.3",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.3/PostDark-0.9.3.zip",
+  "sha256": "0751e290c6e8a878861d641c43e9a63a0b38ca65925014680e8fcf86d0833664",
+  "notes": "Monitor: lê o perfil inteiro, guarda tudo que passa na regra e baixa quantos você quiser por dia.\n\n- O que passa na regra fica guardado na lista e baixa depois, sem precisar ler o perfil de novo\n- Quantos baixar por dia: agora é o total do nicho, somando as contas (o estoque e o limite por conta saíram)\n- Botão Baixar mais: peça mais vídeos na hora, direto da lista\n- Botão Pasta: escolha uma vez onde salvar os vídeos baixados\n- A leitura insiste mais quando a página demora, para não parar antes do fim do perfil"
 }
