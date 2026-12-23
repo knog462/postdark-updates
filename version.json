@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.8.0/PostDark-0.8.0.zip",
-  "sha256": "66e6f1700c333808fb7b5fe7a52c98bd7676c4ae3970642f5e9f23beb7b7930b",
-  "notes": "Stories com sticker de link, montados dentro do app.\n\n- Prévia do Story: arraste o sticker para o lugar certo e puxe a bolinha para mudar o tamanho\n- Cada imagem tem o próprio link, texto e estilo (9 estilos), e dá para marcar um perfil\n- Se a sua arte já tem um botão, dá para deixar só a área clicável\n- \"Usar em outros perfis\" copia as imagens e os links para os perfis que você escolher\n- Story automático não insiste depois de 3 falhas no dia e não posta dobrado se a conexão cair"
+  "version": "0.9.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.0/PostDark-0.9.0.zip",
+  "sha256": "a3dc7a89dce77178f7606909af0e802fb4c6a8075c395ab3e942d93261c69de0",
+  "notes": "Nova aba Monitor: acompanha contas de referência e acha os melhores vídeos delas.\n\n- Adicione as contas por @ ou link e separe por nicho\n- Veja views, likes e quais vídeos foram acima do normal de cada conta\n- Cada nicho tem a sua regra de views e likes: o que passa é baixado sozinho, em pastas por nicho e por conta\n- Usa um perfil só para olhar, que não posta, e espera enquanto houver post saindo\n- Para começar: Monitor > O que baixar > escolha o perfil que faz as visitas"
 }
