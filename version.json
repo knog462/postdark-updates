@@ -1,6 +1,6 @@
 {
-  "version": "0.9.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.1/PostDark-0.9.1.zip",
-  "sha256": "0480a4a07d798dd9bb84e3fe5b34aa787140a170e25a30f27eb52ad18356045f",
-  "notes": "Monitor com várias contas: se uma cair, outra continua.\n\n- Nova parte Monitor > Quem visita: as contas que fazem as visitas ficam aqui, separadas dos perfis que postam\n- Coloque quantas quiser: crie em Nova conta ou use Trazer de Perfis (o login continua salvo)\n- Elas se revezam e, se uma cair, a próxima assume depois de uma pausa e continua de onde parou\n- Para começar: confira se o seu perfil do Monitor está em Quem visita; se não estiver, use Trazer de Perfis"
+  "version": "0.9.2",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.2/PostDark-0.9.2.zip",
+  "sha256": "5913ff49d61913103fdf51688281a9fa803229d85884bfa5c440c249172fd3e0",
+  "notes": "Monitor mais claro, com o perfil inteiro e estoque de vídeos.\n\n- A aba Vídeos abre só com o que passou na regra, e a regra aparece escrita em cima. O resto fica em Tudo que vi\n- Vídeo baixado mostra uma cena do próprio vídeo, para reconhecer mesmo quando a conta repete a capa\n- Novo em O que baixar > Vídeos de quando: O perfil inteiro lê todos os vídeos da conta uma vez\n- Novo em O que baixar > Quanto baixar: com Estoque, deixa uma quantidade pronta, guarda o resto e baixa mais conforme você usa"
 }
