@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.3/PostDark-0.9.3.zip",
-  "sha256": "0751e290c6e8a878861d641c43e9a63a0b38ca65925014680e8fcf86d0833664",
-  "notes": "Monitor: lê o perfil inteiro, guarda tudo que passa na regra e baixa quantos você quiser por dia.\n\n- O que passa na regra fica guardado na lista e baixa depois, sem precisar ler o perfil de novo\n- Quantos baixar por dia: agora é o total do nicho, somando as contas (o estoque e o limite por conta saíram)\n- Botão Baixar mais: peça mais vídeos na hora, direto da lista\n- Botão Pasta: escolha uma vez onde salvar os vídeos baixados\n- A leitura insiste mais quando a página demora, para não parar antes do fim do perfil"
+  "version": "0.9.4",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.4/PostDark-0.9.4.zip",
+  "sha256": "c110c8d10863e2e8ee05e66e298de36e1b505e3cdbbf4e3384e471b061f9207d",
+  "notes": "O Monitor agora só roda quando você manda.\n\n- Botões Começar a monitorar e Parar, e Agendar para começar todo dia na hora que você escolher\n- Painel no alto da página: o que está fazendo, o que já leu, quantos passaram na regra e quantos baixou\n- A primeira leitura de cada conta é o perfil inteiro; as próximas, só os últimos 14 dias, sem repetir vídeo\n- Reler o perfil inteiro, para quando quiser usar os mesmos vídeos de novo\n- Aba Usados e Apagar os usados (vão para a Lixeira do Windows), na hora ou sozinho depois de alguns dias\n- Corrigido: a leitura às vezes parava antes do fim do perfil sem avisar\n- Nesta atualização o Monitor recomeça do zero. Ficam as contas, as regras, a pasta e os arquivos baixados"
 }

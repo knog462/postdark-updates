@@ -1,5 +1,5 @@
 {
-  "versao": 4,
+  "versao": 5,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -409,6 +409,45 @@
       "Permitir somente cookies essenciais",
       "Only allow essential cookies",
       "Permitir solo cookies necesarias"
+    ]
+  },
+  "monitor": {
+    "url_conta": "https://www.instagram.com/{conta}/reels/",
+    "url_video": "https://www.instagram.com/reel/{codigo}/",
+    "tem_mais": [
+      "has_next_page"
+    ],
+    "views": [
+      "play_count",
+      "ig_play_count",
+      "view_count"
+    ],
+    "likes": [
+      "like_count"
+    ],
+    "likes_escondidos": [
+      "like_and_view_counts_disabled"
+    ],
+    "codigo": [
+      "code"
+    ],
+    "data": [
+      "taken_at"
+    ],
+    "dono": [
+      "user",
+      "owner"
+    ],
+    "video": [
+      "video_versions"
+    ],
+    "capa": [
+      "image_versions2",
+      "display_uri"
+    ],
+    "site_dos_arquivos": [
+      "cdninstagram.com",
+      "fbcdn.net"
     ]
   }
 }
