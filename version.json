@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.0/PostDark-0.9.0.zip",
-  "sha256": "a3dc7a89dce77178f7606909af0e802fb4c6a8075c395ab3e942d93261c69de0",
-  "notes": "Nova aba Monitor: acompanha contas de referência e acha os melhores vídeos delas.\n\n- Adicione as contas por @ ou link e separe por nicho\n- Veja views, likes e quais vídeos foram acima do normal de cada conta\n- Cada nicho tem a sua regra de views e likes: o que passa é baixado sozinho, em pastas por nicho e por conta\n- Usa um perfil só para olhar, que não posta, e espera enquanto houver post saindo\n- Para começar: Monitor > O que baixar > escolha o perfil que faz as visitas"
+  "version": "0.9.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.1/PostDark-0.9.1.zip",
+  "sha256": "0480a4a07d798dd9bb84e3fe5b34aa787140a170e25a30f27eb52ad18356045f",
+  "notes": "Monitor com várias contas: se uma cair, outra continua.\n\n- Nova parte Monitor > Quem visita: as contas que fazem as visitas ficam aqui, separadas dos perfis que postam\n- Coloque quantas quiser: crie em Nova conta ou use Trazer de Perfis (o login continua salvo)\n- Elas se revezam e, se uma cair, a próxima assume depois de uma pausa e continua de onde parou\n- Para começar: confira se o seu perfil do Monitor está em Quem visita; se não estiver, use Trazer de Perfis"
 }
