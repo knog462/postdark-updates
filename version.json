@@ -1,6 +1,6 @@
 {
-  "version": "0.9.5",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.5/PostDark-0.9.5.zip",
-  "sha256": "0871a83e4726dda3e955381c4070e8758cea12818404600c7c98cd51449b8425",
-  "notes": "Nichos no Monitor e distribuição dos vídeos entre os perfis.\n\n- Botão Novo nicho: crie quantos quiser, mesmo antes de adicionar contas. Dá para renomear e apagar\n- Cada nicho tem um grupo com o mesmo nome em Perfis (ex.: Modelo e Humor)\n- Nova aba Distribuir: o vídeo baixado entra sozinho na fila de um perfil do grupo daquele nicho\n- Cada vídeo vai para um perfil só, e quem tem menos vídeos na fila recebe primeiro\n- Escolha quantos dias de vídeos deixar na fila de cada perfil; conforme ele posta, recebe mais\n- Em Usados, cada vídeo mostra para qual perfil foi\n- Em Perfis, os três pontinhos de cada perfil agora têm Grupo"
+  "version": "0.10.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.10.0/PostDark-0.10.0.zip",
+  "sha256": "91874614b72c4578bfdd43c9ace89843ee92a5632fa594b790d7c15e07efde89",
+  "notes": "Nova aba Templates: o app coloca o visual nos vídeos antes de postar.\n\n- 6 templates prontos (Twitter claro e escuro, Tela cheia, Título em cima, Moldura e Meme), e você cria os seus\n- Editor com prévia: arraste o vídeo, a conta e a headline, e teste com um vídeo seu\n- Escolha para quais nichos vai cada template: o app sorteia um por perfil, e ele fica fixo depois do primeiro post\n- Foto, nome e @ são puxados sozinhos de cada perfil\n- Headlines: uma lista por nicho, sorteada a cada vídeo\n- Corte automático das barras, molduras e frases antigas em volta do vídeo, e enquadramento automático\n- Só os vídeos do Monitor ganham template; uma opção inclui também os que você adiciona\n- Na Fila, dá para ver como o vídeo ficou e sortear outra headline\n- O download ficou maior porque o programa que monta os vídeos vai junto"
 }
