@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.10.0/PostDark-0.10.0.zip",
-  "sha256": "91874614b72c4578bfdd43c9ace89843ee92a5632fa594b790d7c15e07efde89",
-  "notes": "Nova aba Templates: o app coloca o visual nos vídeos antes de postar.\n\n- 6 templates prontos (Twitter claro e escuro, Tela cheia, Título em cima, Moldura e Meme), e você cria os seus\n- Editor com prévia: arraste o vídeo, a conta e a headline, e teste com um vídeo seu\n- Escolha para quais nichos vai cada template: o app sorteia um por perfil, e ele fica fixo depois do primeiro post\n- Foto, nome e @ são puxados sozinhos de cada perfil\n- Headlines: uma lista por nicho, sorteada a cada vídeo\n- Corte automático das barras, molduras e frases antigas em volta do vídeo, e enquadramento automático\n- Só os vídeos do Monitor ganham template; uma opção inclui também os que você adiciona\n- Na Fila, dá para ver como o vídeo ficou e sortear outra headline\n- O download ficou maior porque o programa que monta os vídeos vai junto"
+  "version": "0.11.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.11.0/PostDark-0.11.0.zip",
+  "sha256": "49fe0c3cdf3bef1ca8939c9e8fe466f72269f9380ce23e44cda68fe35d10c03a",
+  "notes": "Nova aba Vídeos dentro de cada perfil: veja como cada vídeo da fila vai sair, já com o template.\n\n- Todos os próximos vídeos com a headline, a foto, o nome e o @ no lugar\n- Prévia grande, no começo, no meio e no fim do vídeo\n- Arraste o vídeo para mover e use a roda do mouse para dar zoom: salva sozinho, só naquele vídeo\n- Vídeo inteiro, voltar ao automático, trocar ou escrever a headline e assistir o vídeo pronto\n- Corte e encaixe automáticos como no Dark Page: fica só a parte que se mexe, ocupando o espaço todo, sem cortar a cabeça"
 }
