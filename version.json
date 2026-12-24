@@ -1,6 +1,6 @@
 {
-  "version": "0.9.4",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.4/PostDark-0.9.4.zip",
-  "sha256": "c110c8d10863e2e8ee05e66e298de36e1b505e3cdbbf4e3384e471b061f9207d",
-  "notes": "O Monitor agora só roda quando você manda.\n\n- Botões Começar a monitorar e Parar, e Agendar para começar todo dia na hora que você escolher\n- Painel no alto da página: o que está fazendo, o que já leu, quantos passaram na regra e quantos baixou\n- A primeira leitura de cada conta é o perfil inteiro; as próximas, só os últimos 14 dias, sem repetir vídeo\n- Reler o perfil inteiro, para quando quiser usar os mesmos vídeos de novo\n- Aba Usados e Apagar os usados (vão para a Lixeira do Windows), na hora ou sozinho depois de alguns dias\n- Corrigido: a leitura às vezes parava antes do fim do perfil sem avisar\n- Nesta atualização o Monitor recomeça do zero. Ficam as contas, as regras, a pasta e os arquivos baixados"
+  "version": "0.9.5",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.9.5/PostDark-0.9.5.zip",
+  "sha256": "0871a83e4726dda3e955381c4070e8758cea12818404600c7c98cd51449b8425",
+  "notes": "Nichos no Monitor e distribuição dos vídeos entre os perfis.\n\n- Botão Novo nicho: crie quantos quiser, mesmo antes de adicionar contas. Dá para renomear e apagar\n- Cada nicho tem um grupo com o mesmo nome em Perfis (ex.: Modelo e Humor)\n- Nova aba Distribuir: o vídeo baixado entra sozinho na fila de um perfil do grupo daquele nicho\n- Cada vídeo vai para um perfil só, e quem tem menos vídeos na fila recebe primeiro\n- Escolha quantos dias de vídeos deixar na fila de cada perfil; conforme ele posta, recebe mais\n- Em Usados, cada vídeo mostra para qual perfil foi\n- Em Perfis, os três pontinhos de cada perfil agora têm Grupo"
 }
