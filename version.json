@@ -1,6 +1,6 @@
 {
-  "version": "0.11.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.11.0/PostDark-0.11.0.zip",
-  "sha256": "49fe0c3cdf3bef1ca8939c9e8fe466f72269f9380ce23e44cda68fe35d10c03a",
-  "notes": "Nova aba Vídeos dentro de cada perfil: veja como cada vídeo da fila vai sair, já com o template.\n\n- Todos os próximos vídeos com a headline, a foto, o nome e o @ no lugar\n- Prévia grande, no começo, no meio e no fim do vídeo\n- Arraste o vídeo para mover e use a roda do mouse para dar zoom: salva sozinho, só naquele vídeo\n- Vídeo inteiro, voltar ao automático, trocar ou escrever a headline e assistir o vídeo pronto\n- Corte e encaixe automáticos como no Dark Page: fica só a parte que se mexe, ocupando o espaço todo, sem cortar a cabeça"
+  "version": "0.11.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.11.1/PostDark-0.11.1.zip",
+  "sha256": "c9668a4268da51f4a1addfb35e35a5fa275f473bba54b40725d9978708c0507c",
+  "notes": "Correção de visual: a lista de perfis não estica mais quando há poucos perfis.\n\n- O mesmo espaço sobrando foi corrigido em Análise, Templates e nas abas Horários e Legendas do perfil"
 }
