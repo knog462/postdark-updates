@@ -1,6 +1,6 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.13.0/PostDark-0.13.0.zip",
-  "sha256": "4612b83691f78f9577773d5c7a9cd3892f7a925e2343683536be31a340c89558",
-  "notes": "O nome certo em cada vídeo, e o mesmo vídeo em mais de uma rede.\n\n- Template e lista de Perfis usam o nome da conta do Instagram (conta sem nome mostra o @)\n- O app lê sozinho nome, @ e foto das contas do Facebook, TikTok e X. Dá para corrigir em Conta e proxy > Nome e foto\n- Aba Vídeos: escolha a rede e veja como o vídeo fica com a conta de lá\n- Postar também no Facebook, TikTok e X, minutos depois do Instagram. Antes, grave uma postagem da rede em Configurações > Gravação e ligue em Conta e proxy\n- A Análise mostra o resultado de cada rede. Se uma falhar, as outras continuam\n- As outras redes são novidade: comece com um perfil e confira o primeiro vídeo"
+  "version": "0.13.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.13.1/PostDark-0.13.1.zip",
+  "sha256": "d714148e9d56e922941231391dba8278d76bce1886d2233a5b1146f270151142",
+  "notes": "O app ficou mais leve para o PC.\n\n- Montar vídeo com template usa a placa de vídeo (AMD) e bem menos processador. Se a placa falhar, o app volta sozinho ao jeito antigo\n- Com o PC ocupado, a montagem adiantada espera até 30 minutos. Na hora do post, nunca espera\n- Leitura do nome da conta do Instagram melhorada, para quando a página demora ou não mostra o @"
 }
