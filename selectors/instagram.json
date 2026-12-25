@@ -1,5 +1,5 @@
 {
-  "versao": 5,
+  "versao": 6,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -449,5 +449,104 @@
       "cdninstagram.com",
       "fbcdn.net"
     ]
+  },
+  "redes": {
+    "_explicacao": "Onde ler o nome, o @ e a foto da conta conectada em cada rede (o app só olha). 'conta' = página da própria conta; 'dados' = onde o site guarda quem está conectado; 'link_da_conta' = o botão do menu que leva à própria conta; 'titulo' = o nome dentro do título da página.",
+    "facebook": {
+      "entrar": "https://www.facebook.com/login",
+      "conta": "https://www.facebook.com/me",
+      "pode_nao_ter_usuario": true,
+      "nome": [
+        "div[role='main'] h1"
+      ],
+      "titulo": [
+        "(.+?)\\s*[|\\-–]\\s*Facebook"
+      ],
+      "usuario_no_endereco": "https?://[^/]*facebook\\.com/(?!profile\\.php|people/|me/?$|login|checkpoint|recover|home)([A-Za-z0-9.]{3,})/?(?:\\?|#|$)",
+      "foto": [
+        "div[role='main'] svg[role='img'] image",
+        "meta[property='og:image']"
+      ],
+      "ignorar": [
+        "Facebook",
+        "Notificações",
+        "Notifications",
+        "Entrar no Facebook",
+        "Log in to Facebook"
+      ]
+    },
+    "tiktok": {
+      "entrar": "https://www.tiktok.com/login",
+      "conta": "https://www.tiktok.com/",
+      "ir_para_a_conta": "https://www.tiktok.com/@{usuario}",
+      "dados": [
+        {
+          "script": "script#__UNIVERSAL_DATA_FOR_REHYDRATION__",
+          "caminho": [
+            "__DEFAULT_SCOPE__",
+            "webapp.app-context",
+            "user"
+          ]
+        },
+        {
+          "script": "script#SIGI_STATE",
+          "caminho": [
+            "AppContext",
+            "appContext",
+            "user"
+          ]
+        }
+      ],
+      "campos": {
+        "usuario": [
+          "uniqueId"
+        ],
+        "nome": [
+          "nickName",
+          "nickname"
+        ],
+        "foto": [
+          "avatarUri",
+          "avatarMedium",
+          "avatarThumb"
+        ]
+      },
+      "link_da_conta": [
+        "a[data-e2e='nav-profile']"
+      ],
+      "nome": [
+        "[data-e2e='user-subtitle']"
+      ],
+      "titulo": [
+        "(.+?)\\s*\\(@[^)]+\\)"
+      ],
+      "usuario_no_endereco": "https?://[^/]*tiktok\\.com/@([A-Za-z0-9._]{2,})",
+      "foto": [
+        "[data-e2e='user-avatar'] img"
+      ],
+      "ignorar": [
+        "TikTok"
+      ]
+    },
+    "x": {
+      "entrar": "https://x.com/login",
+      "conta": "https://x.com/home",
+      "ir_para_a_conta": "https://x.com/{usuario}",
+      "link_da_conta": [
+        "a[data-testid='AppTabBar_Profile_Link']"
+      ],
+      "nome": [],
+      "titulo": [
+        "(.+?)\\s*\\(@[^)]+\\)"
+      ],
+      "usuario_no_endereco": "https?://(?:www\\.)?(?:x|twitter)\\.com/(?!home|login|i/|explore|notifications|messages|compose|search)([A-Za-z0-9_]{1,15})/?(?:\\?|$)",
+      "foto": [
+        "a[href$='/photo'] img",
+        "[data-testid='SideNav_AccountSwitcher_Button'] img"
+      ],
+      "ignorar": [
+        "X"
+      ]
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.12.0/PostDark-0.12.0.zip",
-  "sha256": "0542b5ee86a4c4e28a678f3d308518ea12e67e27950c5729424643844da41cd2",
-  "notes": "Templates mais automáticos: o vídeo se encaixa sozinho, com a pessoa no centro.\n\n- O corte acha as pessoas do vídeo e centraliza nelas. Preencher é o normal\n- Tira das bordas resto de frase e @ de outra página\n- Vídeo com outro em cima (react): fica só o vídeo comentado\n- O espaço do vídeo se ajusta ao formato dele, para cortar menos\n- Precisa olhar: quando o corte fica em dúvida, o vídeo espera você e o próximo sai no lugar\n- Escolha o template de cada perfil na aba Vídeos, ou deixe no sorteio\n- Monitor > Distribuir mostra o caminho dos vídeos, do baixado ao postado, e onde parou"
+  "version": "0.13.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.13.0/PostDark-0.13.0.zip",
+  "sha256": "4612b83691f78f9577773d5c7a9cd3892f7a925e2343683536be31a340c89558",
+  "notes": "O nome certo em cada vídeo, e o mesmo vídeo em mais de uma rede.\n\n- Template e lista de Perfis usam o nome da conta do Instagram (conta sem nome mostra o @)\n- O app lê sozinho nome, @ e foto das contas do Facebook, TikTok e X. Dá para corrigir em Conta e proxy > Nome e foto\n- Aba Vídeos: escolha a rede e veja como o vídeo fica com a conta de lá\n- Postar também no Facebook, TikTok e X, minutos depois do Instagram. Antes, grave uma postagem da rede em Configurações > Gravação e ligue em Conta e proxy\n- A Análise mostra o resultado de cada rede. Se uma falhar, as outras continuam\n- As outras redes são novidade: comece com um perfil e confira o primeiro vídeo"
 }
