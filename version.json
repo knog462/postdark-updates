@@ -1,6 +1,6 @@
 {
-  "version": "0.14.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.14.0/PostDark-0.14.0.zip",
-  "sha256": "bc79bcdf7ee751d1e3c0c77202c7f84df4331818b40f83afe395d9cd9e4789c7",
-  "notes": "Agora o PostDark recebe contas do seu celular.\n\n- Novo em Configurações > Celular: conecte o NavDark lendo um código e receba no PC as contas em que você já entrou. Você escolhe o perfil e o proxy, e o app coloca o login e diz se entrou\n- Aviso na página Perfis quando chega uma conta\n- Na aba Notas de cada perfil: usuário, contato, senha e observações de cada conta, guardados cifrados. O app nunca digita a senha\n- As fichas vão junto no backup com senha\n- Importar cookies corrigido: logins com validade muito longa eram descartados pelo navegador e a conta não entrava"
+  "version": "0.15.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.15.0/PostDark-0.15.0.zip",
+  "sha256": "98af6c743c59e2347714c481ddb83cf2fc6cb1a4710657449f676d276bff7ab6",
+  "notes": "Threads e YouTube Shorts no PostDark.\n\n- Threads e YouTube agora aparecem nas contas conectadas de cada perfil. Dá para conectar em Conta e proxy e postar nas duas depois do Instagram, com o nome e a foto da conta de cada uma\n- Antes de postar nelas, grave uma postagem de cada em Configurações > Gravação. No YouTube, apague o título que ele coloca sozinho e escreva outro\n- No YouTube, o título é a primeira linha da legenda, e o app espera o vídeo terminar de subir antes de publicar\n- Clicar no ícone colorido de uma rede abre a conta no navegador do seu PC\n- O X agora aparece na lista de Gravação"
 }

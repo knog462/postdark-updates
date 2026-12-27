@@ -1,5 +1,5 @@
 {
-  "versao": 6,
+  "versao": 7,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -451,7 +451,7 @@
     ]
   },
   "redes": {
-    "_explicacao": "Onde ler o nome, o @ e a foto da conta conectada em cada rede (o app só olha). 'conta' = página da própria conta; 'dados' = onde o site guarda quem está conectado; 'link_da_conta' = o botão do menu que leva à própria conta; 'titulo' = o nome dentro do título da página.",
+    "_explicacao": "Onde ler o nome, o @ e a foto da conta conectada em cada rede (o app só olha). 'conta' = página da própria conta; 'dados' = onde o site guarda quem está conectado; 'link_da_conta' = o botão do menu que leva à própria conta; 'titulo' = o nome dentro do título da página. 'enviando' = o aviso de que o vídeo ainda está subindo (o app espera antes do clique final); 'sucesso' = textos de confirmação (expressões); 'sucesso_sozinho' = o texto só vale se estiver sozinho; 'link_post' e 'link_do_codigo' = de onde sai o link do vídeo.",
     "facebook": {
       "entrar": "https://www.facebook.com/login",
       "conta": "https://www.facebook.com/me",
@@ -546,6 +546,72 @@
       ],
       "ignorar": [
         "X"
+      ]
+    },
+    "threads": {
+      "entrar": "https://www.threads.com/login",
+      "conta": "https://www.threads.com/",
+      "ir_para_a_conta": "https://www.threads.com/@{usuario}",
+      "link_da_conta": [
+        "a[href*='/@']:has(svg[aria-label='Perfil'])",
+        "a[href*='/@']:has(svg[aria-label='Profile'])"
+      ],
+      "nome": [],
+      "titulo": [
+        "(?!@)(.+?)\\s*\\(@[^)]+\\)"
+      ],
+      "usuario_no_endereco": "https?://[^/]*threads\\.(?:com|net)/@([A-Za-z0-9._]{2,30})/?(?:\\?|#|$)",
+      "foto": [
+        "meta[property='og:image']"
+      ],
+      "ignorar": [
+        "Threads"
+      ],
+      "sucesso": [
+        "^\\s*(Publicado|Postado|Posted|Published)[.!]?\\s*$"
+      ],
+      "sucesso_sozinho": true,
+      "link_do_codigo": "https://www.threads.com/@{usuario}/post/{codigo}"
+    },
+    "youtube": {
+      "entrar": "https://accounts.google.com/ServiceLogin?service=youtube&continue=https%3A%2F%2Fwww.youtube.com%2F",
+      "conta": "https://www.youtube.com/feed/you",
+      "ir_para_a_conta": "https://www.youtube.com/@{usuario}",
+      "link_da_conta": [
+        "ytd-browse[page-subtype='you'] yt-page-header-renderer a[href*='/@']",
+        "ytd-browse[page-subtype='you'] ytd-profile-page-header-renderer a[href*='/@']",
+        "ytd-guide-renderer a[title='Seu canal'][href*='/@']",
+        "ytd-guide-renderer a[title='Your channel'][href*='/@']",
+        "ytd-guide-renderer a[title='Tu canal'][href*='/@']"
+      ],
+      "nome": [],
+      "titulo": [
+        "(.+?)\\s+-\\s+YouTube$"
+      ],
+      "usuario_no_endereco": "https?://(?:www\\.|m\\.)?youtube\\.com/@([^/?#]{3,90})/?(?:\\?|#|$)",
+      "foto": [
+        "meta[property='og:image']",
+        "yt-page-header-renderer img"
+      ],
+      "ignorar": [
+        "YouTube"
+      ],
+      "enviando": {
+        "onde": [
+          ".progress-label",
+          "ytcp-video-upload-progress"
+        ],
+        "texto": "(envio|enviando|carregando|uploading|subiendo|subida)(?!\\s*(conclu|complet|finaliz))[^%.]{0,15}\\d+\\s*%"
+      },
+      "sucesso": [
+        "(vídeo|short) publicado",
+        "(video|short) published",
+        "(vídeo|video|short) publicado"
+      ],
+      "link_post": [
+        "ytcp-video-share-dialog a[href*='youtu']",
+        "ytcp-uploads-dialog a[href*='youtube.com/shorts/']",
+        "ytcp-uploads-dialog a[href*='youtu.be/']"
       ]
     }
   }
