@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.18.0/PostDark-0.18.0.zip",
-  "sha256": "198db24b1e1873905bb21e6b27313538c7a079555ab45d23760128999e8f8180",
-  "notes": "Novidade: aba Bot dentro de cada perfil.\n\n- Os vídeos da fila podem passar pelo bot de edição do Telegram antes do template. O vídeo volta editado e entra no lugar do original, que fica guardado\n- Você liga por perfil (vem desligado) e conecta o seu Telegram uma vez só\n- A conversa com o bot é uma lista de etapas que você pode mudar: escrever, esperar resposta, enviar o vídeo e apertar botão\n- \"Testar com um vídeo\" mostra a conversa e abre o original e o editado para comparar, sem mexer na fila\n- Primeiro vai quem posta logo; depois o app deixa 2 vídeos prontos em cada perfil\n- Se o bot der erro, o app tenta de novo cada vez mais devagar. Na hora do post, se o vídeo não voltou, sai o original"
+  "version": "0.18.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.18.1/PostDark-0.18.1.zip",
+  "sha256": "a129121a857401a0c695f3833ad4f320edfdcb4bd9cf52fef1ed4d6b60be5e9e",
+  "notes": "Novidade: aba Bot dentro de cada perfil.\n\n- Os vídeos da fila podem passar pelo bot de edição do Telegram antes do template. O vídeo volta editado e entra no lugar do original, que fica guardado\n- Você liga por perfil (vem desligado) e conecta o seu Telegram uma vez só\n- A conversa com o bot é uma lista de etapas que você pode mudar: escrever, esperar resposta, enviar o vídeo e apertar botão\n- \"Testar com um vídeo\" mostra a conversa e abre o original e o editado para comparar, sem mexer na fila\n- Primeiro vai quem posta logo; depois o app deixa 2 vídeos prontos em cada perfil\n- Se o bot der erro, o app tenta de novo cada vez mais devagar. Na hora do post, se o vídeo não voltou, sai o original\n- O nome do bot, a conversa e o login do Telegram ficam só no seu PC, cifrados. Escreva o @ do bot em Editar conversa"
 }
