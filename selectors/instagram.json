@@ -1,5 +1,5 @@
 {
-  "versao": 7,
+  "versao": 8,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -613,6 +613,57 @@
         "ytcp-uploads-dialog a[href*='youtube.com/shorts/']",
         "ytcp-uploads-dialog a[href*='youtu.be/']"
       ]
+    }
+  },
+  "conferir": {
+    "_explicacao": "Como saber se uma conta ainda existe (o app só abre a página). 'existe' = expressão no título; 'existe_na_pagina' = expressão no código da página; 'nao_existe' = expressão no título ou no texto. {usuario} vira o @. Por dentro: 'saiu_url' e 'saiu_onde' = pediu para entrar ou verificar; 'caiu_url' e 'caiu_texto' = o site diz que a conta foi suspensa. 'so_por_dentro' = a página pública pede login, então não dá para ver de fora.",
+    "instagram": {
+      "existe": "@{usuario}\\b",
+      "nao_existe": "(perfil|profile|p[áa]gina|page)\\s+(n[ãa]o est[áa] dispon[íi]vel|no est[áa] disponible|isn.t available)|p[áa]gina n[ãa]o encontrada|page not found"
+    },
+    "facebook": {
+      "so_por_dentro": true,
+      "saiu_url": "/login|/checkpoint|/recover|two_step",
+      "saiu_onde": [
+        "input[name='pass']"
+      ],
+      "caiu_url": "/checkpoint/(disabled|1501092823525282)|/accounts/disabled",
+      "caiu_texto": "(sua conta foi (desativada|suspensa)|suspendemos (a )?sua conta|we.ve suspended your account|your account has been disabled|suspendimos tu cuenta)"
+    },
+    "tiktok": {
+      "existe": "@{usuario}\\b",
+      "existe_na_pagina": "\"uniqueId\":\"{usuario}\"",
+      "nao_existe": "n[ãa]o foi poss[íi]vel (localizar|encontrar) esta conta|couldn.t find this account|no (se )?(pudo|pudimos) encontrar esta cuenta|account banned|conta banida",
+      "saiu_url": "/login",
+      "saiu_onde": [
+        "#header-login-button",
+        "[data-e2e='top-login-button']"
+      ],
+      "caiu_texto": "(sua conta foi (banida|suspensa)( permanentemente)?|your account (was|has been|is) (permanently )?(banned|suspended)|tu cuenta (fue|ha sido) (suspendida|bloqueada))"
+    },
+    "x": {
+      "existe": "@{usuario}\\b",
+      "nao_existe": "ess[ae] conta n[ãa]o existe|this account doesn.t exist|esta cuenta no existe|^\\s*(conta suspensa|account suspended|cuenta suspendida)\\s*$",
+      "saiu_url": "/login|/i/flow|/account/access",
+      "caiu_texto": "(sua conta (est[áa]|foi) suspensa|your account (is|has been) (permanently )?suspended|tu cuenta (est[áa]|fue) suspendida)"
+    },
+    "threads": {
+      "existe": "@{usuario}\\b",
+      "nao_existe": "(p[áa]gina|page|perfil|profile)\\s+(n[ãa]o est[áa] dispon[íi]vel|no est[áa] disponible|isn.t available)",
+      "saiu_url": "/login|/challenge",
+      "saiu_onde": [
+        "a[href^='/login']"
+      ],
+      "caiu_url": "/accounts/suspended|/suspended"
+    },
+    "youtube": {
+      "existe": ".+ - YouTube$",
+      "nao_existe": "404 not found|(esta conta foi encerrada|este canal foi (encerrado|removido)|this (account|channel) (has been|was) (terminated|removed)|esta cuenta (fue|ha sido) cancelada)",
+      "saiu_url": "accounts\\.google\\.com",
+      "saiu_onde": [
+        "a[href*='accounts.google.com/ServiceLogin']"
+      ],
+      "caiu_texto": "(sua conta foi (encerrada|desativada)|your account has been (terminated|disabled))"
     }
   }
 }

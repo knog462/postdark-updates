@@ -1,6 +1,6 @@
 {
-  "version": "0.15.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.15.0/PostDark-0.15.0.zip",
-  "sha256": "98af6c743c59e2347714c481ddb83cf2fc6cb1a4710657449f676d276bff7ab6",
-  "notes": "Threads e YouTube Shorts no PostDark.\n\n- Threads e YouTube agora aparecem nas contas conectadas de cada perfil. Dá para conectar em Conta e proxy e postar nas duas depois do Instagram, com o nome e a foto da conta de cada uma\n- Antes de postar nelas, grave uma postagem de cada em Configurações > Gravação. No YouTube, apague o título que ele coloca sozinho e escreva outro\n- No YouTube, o título é a primeira linha da legenda, e o app espera o vídeo terminar de subir antes de publicar\n- Clicar no ícone colorido de uma rede abre a conta no navegador do seu PC\n- O X agora aparece na lista de Gravação"
+  "version": "0.16.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.16.0/PostDark-0.16.0.zip",
+  "sha256": "766d7c8c057d92a6ad16c5f585f9eed008803c9da93fb1c92591e532b0b8c946",
+  "notes": "Todas as redes numa abertura só, e aviso de conta caída.\n\n- O navegador abre uma vez e posta em todas as redes do perfil: Instagram, espera confirmar, depois Facebook, TikTok e as outras\n- O app descobre sozinho onde postar: conta conectada e com gravação daquela rede. Dá para desligar uma rede em Conta e proxy\n- Perfil sem Instagram também posta. Se só tem Facebook, posta só no Facebook\n- Se uma rede falhar, as outras continuam. O que pode ter saído nunca é repetido sozinho\n- Duas vezes por dia o app confere se as contas estão no ar. Ícone laranja: precisa entrar de novo. Vermelho com X: a conta caiu\n- Para conferir na hora, ou desligar: Configurações > Publicação"
 }
