@@ -1,6 +1,6 @@
 {
-  "version": "0.17.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.17.0/PostDark-0.17.0.zip",
-  "sha256": "c0ebb1eff4c4aa12594b3a516422bd22cf0c4e8bf16c2ece7abae4dc28b506b4",
-  "notes": "Navegador atualizado: do 152 para o 159 (Camoucat, o nome novo do Camoufox).\n\n- Os perfis continuam iguais: contas, cookies, login, placa de vídeo, tela, núcleos e proxy não mudam. Só a versão do navegador é nova\n- Abre bem mais rápido\n- O navegador novo tem cerca de 1,35 GB. Enquanto ele não é baixado, o app continua postando com o atual\n- Perfis novos continuam cada um com o seu aparelho, sempre fixo\n- Corrigido: a barra de favoritos e o histórico não funcionavam nos perfis"
+  "version": "0.18.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.18.0/PostDark-0.18.0.zip",
+  "sha256": "198db24b1e1873905bb21e6b27313538c7a079555ab45d23760128999e8f8180",
+  "notes": "Novidade: aba Bot dentro de cada perfil.\n\n- Os vídeos da fila podem passar pelo bot de edição do Telegram antes do template. O vídeo volta editado e entra no lugar do original, que fica guardado\n- Você liga por perfil (vem desligado) e conecta o seu Telegram uma vez só\n- A conversa com o bot é uma lista de etapas que você pode mudar: escrever, esperar resposta, enviar o vídeo e apertar botão\n- \"Testar com um vídeo\" mostra a conversa e abre o original e o editado para comparar, sem mexer na fila\n- Primeiro vai quem posta logo; depois o app deixa 2 vídeos prontos em cada perfil\n- Se o bot der erro, o app tenta de novo cada vez mais devagar. Na hora do post, se o vídeo não voltou, sai o original"
 }
