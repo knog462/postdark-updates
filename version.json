@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.16.0/PostDark-0.16.0.zip",
-  "sha256": "766d7c8c057d92a6ad16c5f585f9eed008803c9da93fb1c92591e532b0b8c946",
-  "notes": "Todas as redes numa abertura só, e aviso de conta caída.\n\n- O navegador abre uma vez e posta em todas as redes do perfil: Instagram, espera confirmar, depois Facebook, TikTok e as outras\n- O app descobre sozinho onde postar: conta conectada e com gravação daquela rede. Dá para desligar uma rede em Conta e proxy\n- Perfil sem Instagram também posta. Se só tem Facebook, posta só no Facebook\n- Se uma rede falhar, as outras continuam. O que pode ter saído nunca é repetido sozinho\n- Duas vezes por dia o app confere se as contas estão no ar. Ícone laranja: precisa entrar de novo. Vermelho com X: a conta caiu\n- Para conferir na hora, ou desligar: Configurações > Publicação"
+  "version": "0.17.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.17.0/PostDark-0.17.0.zip",
+  "sha256": "c0ebb1eff4c4aa12594b3a516422bd22cf0c4e8bf16c2ece7abae4dc28b506b4",
+  "notes": "Navegador atualizado: do 152 para o 159 (Camoucat, o nome novo do Camoufox).\n\n- Os perfis continuam iguais: contas, cookies, login, placa de vídeo, tela, núcleos e proxy não mudam. Só a versão do navegador é nova\n- Abre bem mais rápido\n- O navegador novo tem cerca de 1,35 GB. Enquanto ele não é baixado, o app continua postando com o atual\n- Perfis novos continuam cada um com o seu aparelho, sempre fixo\n- Corrigido: a barra de favoritos e o histórico não funcionavam nos perfis"
 }
