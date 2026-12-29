@@ -1,6 +1,6 @@
 {
-  "version": "0.21.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.21.0/PostDark-0.21.0.zip",
-  "sha256": "f69d4e78318d771850ae0c82b694687c151411332760fa3ad30411ede9c2d92f",
-  "notes": "Novidade: crie os seus templates peça por peça, capa em cada perfil e Stories em seguida.\n\n- Templates: editor novo, do zero ou de um pronto. Arraste vídeo, headline, foto, textos, imagens e formas, com linhas rosa que mostram o centro. Seus templates de antes continuam iguais\n- Tirar o fundo das imagens, no seu PC e de graça, com pincel para acertar\n- Testar o template: veja o vídeo tocando, compare versões e olhe em todos os perfis antes de usar\n- Capa em cada perfil: entra em todos os vídeos dele, com ou sem template, em todas as redes. Também pode ser o fundo do template\n- Templates > Capas: coloque várias de uma vez, pelo nome do arquivo\n- Stories: clique no elo entre duas imagens para elas saírem uma logo depois da outra, no mesmo dia, cada uma com o seu link\n\nTeste primeiro em um perfil só. Tirar o fundo leva alguns segundos por imagem."
+  "version": "0.22.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.22.0/PostDark-0.22.0.zip",
+  "sha256": "8ae4a71af203a92fc56657be4074910be6ff0956b77bff6bc5378f33bd48ba24",
+  "notes": "Novidade: a página do perfil ficou bem mais simples, com só três abas.\n\n- Vídeos: um dia embaixo do outro. Arraste para mudar o dia ou a hora. Clique num vídeo e ele abre do lado, com a legenda, a hora e os botões\n- Stories: igual a antes\n- Ajustes: uma linha por assunto (horários, legenda, capa, contas, proxy, anotações), já dizendo como está. Clicou, abre só aquele\n- Conta que caiu ou saiu: aparece Resolver ao lado do nome do perfil\n- A pasta de vídeos agora fica no botão Adicionar vídeos. Backup e Excluir ficam nos três pontinhos do alto. As views do perfil ficam em Análise\n\nA forma de postar não mudou."
 }
