@@ -1,6 +1,6 @@
 {
-  "version": "0.18.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.18.1/PostDark-0.18.1.zip",
-  "sha256": "a129121a857401a0c695f3833ad4f320edfdcb4bd9cf52fef1ed4d6b60be5e9e",
-  "notes": "Novidade: aba Bot dentro de cada perfil.\n\n- Os vídeos da fila podem passar pelo bot de edição do Telegram antes do template. O vídeo volta editado e entra no lugar do original, que fica guardado\n- Você liga por perfil (vem desligado) e conecta o seu Telegram uma vez só\n- A conversa com o bot é uma lista de etapas que você pode mudar: escrever, esperar resposta, enviar o vídeo e apertar botão\n- \"Testar com um vídeo\" mostra a conversa e abre o original e o editado para comparar, sem mexer na fila\n- Primeiro vai quem posta logo; depois o app deixa 2 vídeos prontos em cada perfil\n- Se o bot der erro, o app tenta de novo cada vez mais devagar. Na hora do post, se o vídeo não voltou, sai o original\n- O nome do bot, a conversa e o login do Telegram ficam só no seu PC, cifrados. Escreva o @ do bot em Editar conversa"
+  "version": "0.19.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.19.0/PostDark-0.19.0.zip",
+  "sha256": "42b161cf68d424f34c2a32a6584d7bac16b076333282691fd8ed8c86dcbc77f5",
+  "notes": "Novidade: página Bot no menu, que cuida dos vídeos de todos os perfis num lugar só (saiu de dentro dos perfis).\n\n- Fila: todos os vídeos na ordem em que vão para o bot. Primeiro quem vai postar e não tem nada pronto, depois um de cada perfil, sem parar até fazer todos\n- O vídeo editado entra no lugar do original, com o mesmo nome. O original vai para a Lixeira do Windows\n- Perfil ligado no bot só posta vídeo que voltou dele. Dá para mudar em Ajustes\n- Conversa: monte as etapas e veja ao lado como vai ficar no Telegram\n- Teste: mostra passo a passo se o vídeo foi, voltou e entrou no lugar do original. A conversa só começa a valer depois de um teste que deu certo\n- Dá para usar mais de um número do Telegram ao mesmo tempo\n\nAntes de ligar os perfis, faça o teste: perfil ligado não posta enquanto os vídeos não voltarem do bot."
 }
