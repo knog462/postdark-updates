@@ -1,6 +1,6 @@
 {
-  "version": "0.22.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.22.0/PostDark-0.22.0.zip",
-  "sha256": "8ae4a71af203a92fc56657be4074910be6ff0956b77bff6bc5378f33bd48ba24",
-  "notes": "Novidade: a página do perfil ficou bem mais simples, com só três abas.\n\n- Vídeos: um dia embaixo do outro. Arraste para mudar o dia ou a hora. Clique num vídeo e ele abre do lado, com a legenda, a hora e os botões\n- Stories: igual a antes\n- Ajustes: uma linha por assunto (horários, legenda, capa, contas, proxy, anotações), já dizendo como está. Clicou, abre só aquele\n- Conta que caiu ou saiu: aparece Resolver ao lado do nome do perfil\n- A pasta de vídeos agora fica no botão Adicionar vídeos. Backup e Excluir ficam nos três pontinhos do alto. As views do perfil ficam em Análise\n\nA forma de postar não mudou."
+  "version": "0.23.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.23.0/PostDark-0.23.0.zip",
+  "sha256": "3615d5e3ce453a40c131a315798484fe8b5e67b1c982207b6d56d137e1b72fe3",
+  "notes": "Novidade: o vídeo se encaixa sozinho no template, sem você precisar ajustar nada.\n\n- Nenhum vídeo fica mais esperando você olhar o corte. Se quiser essa espera de volta, a chave está em Templates > Para onde vai\n- O corte acompanha a pessoa: se ela anda na cena, o enquadramento vai junto, e muda quando troca a cena. Vale para vídeo mais largo que o espaço do template\n- Sobras da página de onde o vídeo veio (foto, faixa, logo entrando na imagem) saem sozinhas\n- Enquadrar à mão continua, só para quando você quiser. Vídeo que você já ajustou fica como você deixou; para usar o novo, clique em Voltar ao automático\n\nA forma de postar não mudou."
 }
