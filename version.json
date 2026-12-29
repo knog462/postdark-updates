@@ -1,6 +1,6 @@
 {
-  "version": "0.23.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.23.0/PostDark-0.23.0.zip",
-  "sha256": "3615d5e3ce453a40c131a315798484fe8b5e67b1c982207b6d56d137e1b72fe3",
-  "notes": "Novidade: o vídeo se encaixa sozinho no template, sem você precisar ajustar nada.\n\n- Nenhum vídeo fica mais esperando você olhar o corte. Se quiser essa espera de volta, a chave está em Templates > Para onde vai\n- O corte acompanha a pessoa: se ela anda na cena, o enquadramento vai junto, e muda quando troca a cena. Vale para vídeo mais largo que o espaço do template\n- Sobras da página de onde o vídeo veio (foto, faixa, logo entrando na imagem) saem sozinhas\n- Enquadrar à mão continua, só para quando você quiser. Vídeo que você já ajustou fica como você deixou; para usar o novo, clique em Voltar ao automático\n\nA forma de postar não mudou."
+  "version": "0.24.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.24.0/PostDark-0.24.0.zip",
+  "sha256": "84739e536450b47bc2e128e6bb470457884c048027135f8bc53e5d0bdf499a53",
+  "notes": "Novidade: se um perfil cair, os vídeos dele não se perdem mais.\n\n- Cada perfil guarda só 1 dia de vídeos do Monitor; o resto fica guardado no conteúdo, e o app manda mais conforme o perfil posta. Ao atualizar, o que passa de 1 dia volta sozinho para o conteúdo\n- A conta caiu: os vídeos que ainda não saíram voltam e vão para outro perfil do grupo. Se ela só precisa entrar de novo, o app espera 24 horas antes\n- Excluir um perfil também devolve os vídeos do Monitor\n- Passar vídeos para outro perfil, nos três pontinhos: leva todos de uma vez, também os que você colocou à mão\n- A aba Vídeos mostra só hoje e amanhã; os outros aparecem em Ver como lista\n\nA forma de postar não mudou."
 }
