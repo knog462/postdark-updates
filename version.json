@@ -1,6 +1,6 @@
 {
-  "version": "0.25.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.25.0/PostDark-0.25.0.zip",
-  "sha256": "b0b2252e412569757c4d02786ba272221cb41fc9d50235669a3240ef2cd9a1bc",
-  "notes": "Novidade: a aba Vídeos não mistura mais o que vai sair com o que já saiu.\n\n- Vídeos de hoje: só o que ainda vai sair, hoje e amanhã\n- Vídeos usados: os que já foram postados, separados por dia, com a hora e as views. Clique em um para ver o link e a legenda\n- Um dia depois de postado, o vídeo é apagado do computador de vez, em todos os perfis. Nunca no mesmo dia, para você ainda poder usar em outro perfil. A capa, as views e o link continuam em Vídeos usados\n- Se o vídeo ainda vai sair em outro perfil ou em outra rede, ele espera. Vídeos postados antes desta versão não entram nesta regra\n- Quer guardar os vídeos de um perfil? Desligue em Ajustes > Horários\n\nA forma de postar não mudou."
+  "version": "0.26.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.26.0/PostDark-0.26.0.zip",
+  "sha256": "5f0ad183d9a9f6205272c1ad9f53eff751e18f4e23f4e31696445e60f439cd20",
+  "notes": "Novidade: Proxy do celular. Os perfis que você escolher saem pela internet do chip do seu celular, ligado no cabo USB.\n\n- Em Proxies, o app mostra 4 passos para conectar o celular. É só na primeira vez\n- Escolha os perfis em Proxies > Escolher perfis, ou dentro do perfil em Ajustes > Proxy\n- O IP muda antes de cada perfil abrir, nunca com o navegador dele aberto\n- Cada celular atende um perfil por vez. Dá para usar mais de um celular\n- Celular desconectou? Os posts desses perfis esperam. Nada sai pela internet da sua casa\n- Usa a Central de Postagem com o mesmo celular? Desligue o proxy nela antes\n\nQuem não usar o Proxy do celular continua como estava. A forma de postar não mudou."
 }
