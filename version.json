@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.24.0/PostDark-0.24.0.zip",
-  "sha256": "84739e536450b47bc2e128e6bb470457884c048027135f8bc53e5d0bdf499a53",
-  "notes": "Novidade: se um perfil cair, os vídeos dele não se perdem mais.\n\n- Cada perfil guarda só 1 dia de vídeos do Monitor; o resto fica guardado no conteúdo, e o app manda mais conforme o perfil posta. Ao atualizar, o que passa de 1 dia volta sozinho para o conteúdo\n- A conta caiu: os vídeos que ainda não saíram voltam e vão para outro perfil do grupo. Se ela só precisa entrar de novo, o app espera 24 horas antes\n- Excluir um perfil também devolve os vídeos do Monitor\n- Passar vídeos para outro perfil, nos três pontinhos: leva todos de uma vez, também os que você colocou à mão\n- A aba Vídeos mostra só hoje e amanhã; os outros aparecem em Ver como lista\n\nA forma de postar não mudou."
+  "version": "0.25.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.25.0/PostDark-0.25.0.zip",
+  "sha256": "b0b2252e412569757c4d02786ba272221cb41fc9d50235669a3240ef2cd9a1bc",
+  "notes": "Novidade: a aba Vídeos não mistura mais o que vai sair com o que já saiu.\n\n- Vídeos de hoje: só o que ainda vai sair, hoje e amanhã\n- Vídeos usados: os que já foram postados, separados por dia, com a hora e as views. Clique em um para ver o link e a legenda\n- Um dia depois de postado, o vídeo é apagado do computador de vez, em todos os perfis. Nunca no mesmo dia, para você ainda poder usar em outro perfil. A capa, as views e o link continuam em Vídeos usados\n- Se o vídeo ainda vai sair em outro perfil ou em outra rede, ele espera. Vídeos postados antes desta versão não entram nesta regra\n- Quer guardar os vídeos de um perfil? Desligue em Ajustes > Horários\n\nA forma de postar não mudou."
 }
