@@ -1,5 +1,5 @@
 {
-  "versao": 12,
+  "versao": 13,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -927,8 +927,12 @@
       "abrir": [
         "role=button[name=/^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$/i]",
         "[role='button']:text-matches('^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$','i')",
-        "button:text-matches('^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$','i')"
+        "button:text-matches('^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$','i')",
+        "role=button[name=/(alterar|mudar|trocar|editar|adicionar|change|edit|add|cambiar|editar) .{0,16}(foto|photo|avatar|imagem|picture)/i]",
+        "main button:has(img[alt*='foto' i]), main button:has(img[alt*='photo' i])",
+        "main [role='button']:has(img[alt*='foto' i]), main [role='button']:has(img[alt*='photo' i])"
       ],
+      "nunca": "\\b(remover|excluir|apagar|remove|delete|eliminar|quitar)\\b",
       "carregar": [
         "role=button[name=/^(Carregar foto|Upload photo|Subir foto)$/i]",
         "[role='button']:text-matches('^(Carregar foto|Upload photo|Subir foto)$','i')",
@@ -962,7 +966,12 @@
       "username .{0,30}(is|already) (taken|in use)",
       "already taken",
       "nombre de usuario .{0,40}no está disponible",
-      "ya está en uso"
+      "ya está en uso",
+      "(nome|usuário) .{0,60}(não (está|é|fica) disponível|indisponível|já existe|não pode ser usado)",
+      "(escolha|tente|experimente|use) (um )?outro nome",
+      "username .{0,40}(can.t be used|unavailable|already exists)",
+      "(choose|try|pick|use) (a different|another) (user)?name",
+      "(elige|prueba|usa) otro nombre"
     ],
     "textos_recusou": [
       "você (não pode|só poderá) (alterar|mudar|trocar) (seu|o) nome.{0,120}",
