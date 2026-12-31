@@ -1,5 +1,5 @@
 {
-  "versao": 10,
+  "versao": 11,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -763,6 +763,265 @@
       "wait a few minutes",
       "try again later",
       "espera unos minutos"
+    ]
+  },
+  "editar_perfil": {
+    "_explicacao": "Trocar foto, nome, nome de usuário e bio (app/editar_perfil.py). 'planos' = caminhos tentados em ordem: abre a url, clica em cada item de 'caminho', escreve no 'campo' e clica em 'salvar'. {usuario} vira o @ de agora. 'fica' = depois de salvar o campo continua na tela. 'dono' = nomes dos dados que o Instagram manda para a página. Textos são expressões.",
+    "dono": {
+      "usuario": [
+        "username"
+      ],
+      "nome": [
+        "full_name"
+      ],
+      "bio": [
+        "biography"
+      ],
+      "posts": [
+        "media_count"
+      ],
+      "seguidores": [
+        "follower_count"
+      ],
+      "seguindo": [
+        "following_count"
+      ],
+      "foto": [
+        "hd_profile_pic_url_info",
+        "profile_pic_url_hd",
+        "profile_pic_url"
+      ]
+    },
+    "resumo": [
+      "meta[property='og:description']",
+      "meta[name='description']"
+    ],
+    "resumo_numeros": {
+      "seguidores": "([\\d.,]+\\s*(?:mil|mi|k|m)?)\\s+(?:seguidores|followers)",
+      "seguindo": "([\\d.,]+\\s*(?:mil|mi|k|m)?)\\s+(?:seguindo|following|seguidos)",
+      "posts": "([\\d.,]+\\s*(?:mil|mi|k|m)?)\\s+(?:posts|publicações|publicaciones)"
+    },
+    "nome": {
+      "planos": [
+        {
+          "url": "https://accountscenter.instagram.com/profiles/",
+          "caminho": [
+            [
+              "a[href*='/profiles/']:has(:text-is('{usuario}'))",
+              "[role='listitem']:has(:text-is('{usuario}')) >> role=button",
+              "[role='button']:has(:text-is('{usuario}'))",
+              "a[href*='/profiles/']:has(:text-is('@{usuario}'))"
+            ],
+            [
+              "a[href*='/name']",
+              "role=link[name=/^(Nome|Name|Nombre)\\b/i]",
+              "role=button[name=/^(Nome|Name|Nombre)\\b/i]",
+              "role=listitem >> text=/^(Nome|Name|Nombre)$/i"
+            ]
+          ],
+          "campo": [
+            "[role='dialog'] input[type='text']:visible",
+            "role=textbox[name=/^(Nome|Name|Nombre)/i]"
+          ],
+          "salvar": [
+            "role=button[name=/^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$/i]",
+            "[role='button']:text-matches('^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$','i')",
+            "button:text-matches('^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$','i')"
+          ]
+        },
+        {
+          "url": "https://www.instagram.com/accounts/edit/",
+          "caminho": [],
+          "campo": [
+            "input#pepName"
+          ],
+          "salvar": [
+            "role=button[name=/^(Enviar|Submit|Salvar|Save|Guardar)$/i]",
+            "[role='button']:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')",
+            "button:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')"
+          ],
+          "fica": true
+        }
+      ]
+    },
+    "usuario": {
+      "planos": [
+        {
+          "url": "https://accountscenter.instagram.com/profiles/",
+          "caminho": [
+            [
+              "a[href*='/profiles/']:has(:text-is('{usuario}'))",
+              "[role='listitem']:has(:text-is('{usuario}')) >> role=button",
+              "[role='button']:has(:text-is('{usuario}'))",
+              "a[href*='/profiles/']:has(:text-is('@{usuario}'))"
+            ],
+            [
+              "a[href*='/username']",
+              "role=link[name=/^(Nome de usuário|Username|Nombre de usuario)\\b/i]",
+              "role=button[name=/^(Nome de usuário|Username|Nombre de usuario)\\b/i]",
+              "role=listitem >> text=/^(Nome de usuário|Username|Nombre de usuario)$/i"
+            ]
+          ],
+          "campo": [
+            "[role='dialog'] input[type='text']:visible",
+            "role=textbox[name=/^(Nome de usuário|Username|Nombre de usuario)/i]"
+          ],
+          "salvar": [
+            "role=button[name=/^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$/i]",
+            "[role='button']:text-matches('^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$','i')",
+            "button:text-matches('^(Concluir|Concluído|Salvar|Enviar|Done|Save|Submit|Listo|Guardar)$','i')"
+          ]
+        },
+        {
+          "url": "https://www.instagram.com/accounts/edit/",
+          "caminho": [],
+          "campo": [
+            "input#pepUsername"
+          ],
+          "salvar": [
+            "role=button[name=/^(Enviar|Submit|Salvar|Save|Guardar)$/i]",
+            "[role='button']:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')",
+            "button:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')"
+          ],
+          "fica": true
+        }
+      ]
+    },
+    "bio": {
+      "planos": [
+        {
+          "url": "https://www.instagram.com/accounts/edit/",
+          "caminho": [],
+          "campo": [
+            "textarea#pepBio",
+            "textarea"
+          ],
+          "salvar": [
+            "role=button[name=/^(Enviar|Submit|Salvar|Save|Guardar)$/i]",
+            "[role='button']:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')",
+            "button:text-matches('^(Enviar|Submit|Salvar|Save|Guardar)$','i')"
+          ],
+          "fica": true
+        }
+      ]
+    },
+    "foto": {
+      "url": "https://www.instagram.com/accounts/edit/",
+      "abrir": [
+        "role=button[name=/^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$/i]",
+        "[role='button']:text-matches('^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$','i')",
+        "button:text-matches('^(Alterar foto|Alterar foto do perfil|Change photo|Change profile photo|Cambiar foto|Cambiar foto del perfil)$','i')"
+      ],
+      "carregar": [
+        "role=button[name=/^(Carregar foto|Upload photo|Subir foto)$/i]",
+        "[role='button']:text-matches('^(Carregar foto|Upload photo|Subir foto)$','i')",
+        "button:text-matches('^(Carregar foto|Upload photo|Subir foto)$','i')"
+      ],
+      "arquivo": [
+        "form[enctype='multipart/form-data'] input[type='file'][accept*='image']",
+        "input[type='file'][accept*='image']"
+      ],
+      "resposta": [
+        "web_change_profile_picture",
+        "change_profile_picture"
+      ],
+      "textos_salvo": [
+        "foto d[eo] perfil (adicionada|atualizada|alterada)",
+        "profile photo (added|updated|changed)",
+        "foto del perfil (agregada|actualizada)"
+      ]
+    },
+    "textos_salvo": [
+      "perfil salvo",
+      "profile saved",
+      "perfil guardado",
+      "(alterações|cambios) (salvas|guardados)",
+      "changes saved"
+    ],
+    "textos_em_uso": [
+      "nome de usuário .{0,40}não está disponível",
+      "já (está|foi) (em uso|sendo usado|escolhido)",
+      "username .{0,40}(isn.t|is not) available",
+      "username .{0,30}(is|already) (taken|in use)",
+      "already taken",
+      "nombre de usuario .{0,40}no está disponible",
+      "ya está en uso"
+    ],
+    "textos_recusou": [
+      "você (não pode|só poderá) (alterar|mudar|trocar) (seu|o) nome.{0,120}",
+      "não (foi possível|conseguimos) (alterar|salvar|atualizar).{0,120}",
+      "tente novamente mais tarde.{0,80}",
+      "you (can.t|won.t be able to) change your (user)?name.{0,120}",
+      "couldn.t (save|update|change).{0,120}",
+      "try again later.{0,80}",
+      "no (puedes|podrás) cambiar tu nombre.{0,120}",
+      "inténtalo de nuevo más tarde.{0,80}"
+    ],
+    "erro_onde": [
+      "[role='alert']",
+      "[aria-live='assertive']"
+    ]
+  },
+  "seguindo": {
+    "_explicacao": "Ler quem a conta segue, deixar de seguir e seguir (app/seguindo.py). 'lista' = o trecho do endereço de onde vem a lista; 'pessoa' = nomes dos dados. Textos são expressões.",
+    "abrir": [
+      "a[href='/{usuario}/following/']",
+      "a[href*='/following/']",
+      "role=link[name=/(seguindo|following|seguidos)$/i]"
+    ],
+    "url": "https://www.instagram.com/{usuario}/following/",
+    "lista": [
+      "/friendships/",
+      "following"
+    ],
+    "rolar": [
+      "[role='dialog'] div[style*='overflow']",
+      "[role='dialog']"
+    ],
+    "pessoa": {
+      "usuario": [
+        "username"
+      ],
+      "nome": [
+        "full_name"
+      ],
+      "numero": [
+        "pk",
+        "pk_id",
+        "id"
+      ]
+    },
+    "tem_mais": [
+      "next_max_id",
+      "has_more"
+    ],
+    "ja_segue": [
+      "header >> role=button[name=/^(Seguindo|Following|Siguiendo|Solicitado|Requested)\\b/i]"
+    ],
+    "seguir": [
+      "header >> role=button[name=/^(Seguir|Seguir de volta|Follow|Follow back|Seguir también)$/i]"
+    ],
+    "deixar": [
+      "[role='dialog'] >> text=/^(Deixar de seguir|Unfollow|Dejar de seguir)$/i",
+      "role=button[name=/^(Deixar de seguir|Unfollow|Dejar de seguir)$/i]",
+      "role=menuitem[name=/^(Deixar de seguir|Unfollow|Dejar de seguir)$/i]"
+    ],
+    "confirmar_deixar": [
+      "[role='dialog'] >> role=button[name=/^(Deixar de seguir|Unfollow|Dejar de seguir)$/i]"
+    ],
+    "textos_reclamou": [
+      "tente novamente mais tarde",
+      "ação bloqueada",
+      "restringimos (certas|determinadas) atividades",
+      "try again later",
+      "action blocked",
+      "we (restrict|limit) (certain|how often)",
+      "inténtalo de nuevo más tarde",
+      "acción bloqueada"
+    ],
+    "respostas_reclamou": [
+      "/friendships/create",
+      "/friendships/destroy"
     ]
   }
 }
