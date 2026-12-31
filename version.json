@@ -1,6 +1,6 @@
 {
-  "version": "0.29.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.29.0/PostDark-0.29.0.zip",
-  "sha256": "3f31175f572f7c2488b79ba6a6c4a9341e895c28ee1e48fbffe15c836c981359",
-  "notes": "Entrar na conta com usuário e senha.\n\n- Em Conectar o Instagram agora há três formas: Usuário e senha, Cookies e Abrir navegador\n- O app digita usuário e senha no ritmo de uma pessoa e gera o código do 2FA com a chave completa da conta\n- Senha errada: uma tentativa só. Captcha ou código por SMS ou e-mail: o app para e chama você\n- Se entrar certo, usuário, senha e chave ficam cifrados em Ajustes > Anotações e senhas, com o código do momento e o botão Entrar de novo\n- Corrigido: ao entrar pelo navegador e fechar a janela, o @ e o nome aparecem sozinhos, sem clicar em Verificar\n\nO jeito de postar não mudou."
+  "version": "0.30.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.30.0/PostDark-0.30.0.zip",
+  "sha256": "3241296f72bc4ef47025527c9905e87757c70b62497a06a532a5b6150377ee15",
+  "notes": "Novo perfil numa janela só.\n\n- Nome, grupo, proxy e conta do Instagram na mesma janela. O proxy é gravado antes de a conta abrir\n- Nome fixo: escolha entre o nome da conta e um nome seu, que não muda nas telas. Nos perfis que já existem, em Ajustes > Nome\n- Entrar na conta em segundo plano. Se o Instagram pedir captcha ou código por SMS ou e-mail, o navegador aparece para você\n- Cookies também por arquivo TXT: escolha o arquivo ou arraste para dentro\n- Código do 2FA: reconhece a tela nova do Instagram e, se o primeiro código for recusado, espera um novo e tenta mais uma vez\n\nO jeito de postar não mudou."
 }
