@@ -1,5 +1,5 @@
 {
-  "versao": 8,
+  "versao": 9,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -665,5 +665,87 @@
       ],
       "caiu_texto": "(sua conta foi (encerrada|desativada)|your account has been (terminated|disabled))"
     }
+  },
+  "entrar": {
+    "campo_usuario": [
+      "input[name='username']",
+      "input[name='email']",
+      "input[autocomplete~='username']"
+    ],
+    "campo_senha": [
+      "input[name='password']",
+      "input[name='pass']",
+      "input[type='password']"
+    ],
+    "botao_entrar": [
+      "form#loginForm button[type='submit']",
+      "form button[type='submit']",
+      "form input[type='submit']",
+      "[role='button'][aria-label='Entrar']",
+      "[role='button'][aria-label='Log in']",
+      "[role='button'][aria-label='Log In']",
+      "[role='button'][aria-label='Iniciar sesión']"
+    ],
+    "campo_codigo": [
+      "input[name='verificationCode']",
+      "input[name='security_code']",
+      "input[autocomplete='one-time-code']",
+      "input[name='approvals_code']"
+    ],
+    "botao_codigo": [
+      "button:text-is('Confirmar')",
+      "button:text-is('Confirm')",
+      "[role='button']:text-is('Confirmar')",
+      "[role='button']:text-is('Confirm')",
+      "[role='button']:text-is('Continuar')",
+      "[role='button']:text-is('Continue')"
+    ],
+    "textos_codigo_app": [
+      "app de autenticação",
+      "aplicativo de autenticação",
+      "aplicativo autenticador",
+      "app autenticador",
+      "authentication app",
+      "authenticator app",
+      "app de autenticación",
+      "aplicación de autenticación"
+    ],
+    "url_confirmar": [
+      "/challenge/",
+      "/auth_platform/"
+    ],
+    "captcha": [
+      "iframe[src*='recaptcha']:not([src*='size=invisible'])",
+      "iframe[src*='arkose']",
+      "iframe[src*='funcaptcha']",
+      "iframe[src*='hcaptcha']"
+    ],
+    "textos_confirmar": [
+      "confirme que é você",
+      "confirme que é uma pessoa",
+      "confirm you're human",
+      "confirm it's you",
+      "confirma que eres tú"
+    ],
+    "textos_senha_errada": [
+      "sua senha está incorreta",
+      "sua senha estava incorreta",
+      "a senha que você inseriu está incorreta",
+      "informações de login que você inseriu estão incorretas",
+      "nome de usuário que você inseriu não pertence",
+      "your password was incorrect",
+      "password you entered is incorrect",
+      "login information you entered is incorrect",
+      "username you entered doesn't belong",
+      "la contraseña no es correcta",
+      "la contraseña es incorrecta"
+    ],
+    "textos_esperar": [
+      "aguarde alguns minutos",
+      "tente novamente mais tarde",
+      "wait a few minutes",
+      "try again later",
+      "espera unos minutos"
+    ]
   }
 }
