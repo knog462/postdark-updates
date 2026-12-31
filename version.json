@@ -1,6 +1,6 @@
 {
-  "version": "0.33.2",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.33.2/PostDark-0.33.2.zip",
-  "sha256": "7498309d36f91a9a61087de20f35118a01e72023155c400a876e87ff2dc369e9",
-  "notes": "- Trocou o nome de usuário? A anotação em Ajustes > Anotações e senhas agora acompanha sozinha, mesmo se você trocou pelo celular. O app reconhece a conta pelo número dela, que nunca muda\n- Se entrar outra conta no perfil, a anotação antiga não é tocada\n\nPara atualizar na hora, abra a aba Perfil e clique em Ler de novo.\nO jeito de postar não mudou."
+  "version": "0.34.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.34.0/PostDark-0.34.0.zip",
+  "sha256": "8d61c00d5c0c4cc3844b56201f5a1e06115222186127c8fc9eea1c510057655e",
+  "notes": "- Monitor novo, tudo numa página só: no alto o que está acontecendo e o que precisa de você (botão Resolver), à esquerda os conteúdos, à direita Vídeos, Contas e Regras do conteúdo aberto\n- Quantidade automática: o app soma os posts por dia dos perfis do grupo, deixa esses vídeos prontos e guarda o resto. Conforme os perfis postam, ele baixa os próximos dos guardados sozinho\n- Cada conteúdo mostra para quantos dias ainda há vídeo guardado\n- O vídeo do Monitor vai para a Lixeira do Windows um dia depois de postado e não é baixado de novo. Quer mudar? Monitor > Ajustes\n- Novo conteúdo numa folha só. Contas que visitam, hora, pasta e apagar ficam em Ajustes do Monitor\n- Nos vídeos do perfil, o aviso \"No bot\" virou Esperando a vez, Editando agora ou Deu erro no bot\n\nO jeito de postar não mudou."
 }
