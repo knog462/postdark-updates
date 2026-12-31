@@ -1,6 +1,6 @@
 {
-  "version": "0.30.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.30.0/PostDark-0.30.0.zip",
-  "sha256": "3241296f72bc4ef47025527c9905e87757c70b62497a06a532a5b6150377ee15",
-  "notes": "Novo perfil numa janela só.\n\n- Nome, grupo, proxy e conta do Instagram na mesma janela. O proxy é gravado antes de a conta abrir\n- Nome fixo: escolha entre o nome da conta e um nome seu, que não muda nas telas. Nos perfis que já existem, em Ajustes > Nome\n- Entrar na conta em segundo plano. Se o Instagram pedir captcha ou código por SMS ou e-mail, o navegador aparece para você\n- Cookies também por arquivo TXT: escolha o arquivo ou arraste para dentro\n- Código do 2FA: reconhece a tela nova do Instagram e, se o primeiro código for recusado, espera um novo e tenta mais uma vez\n\nO jeito de postar não mudou."
+  "version": "0.30.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.30.1/PostDark-0.30.1.zip",
+  "sha256": "553a7098e648ad8819733d2a44fd4062e73474fcb32550334e9dbee2bcae8869",
+  "notes": "- Corrigido: o botão Fechar, o X, Criar outro e Pôr vídeos não fechavam as janelas Novo perfil e Conectar o Instagram\n- Os botões de voltar e avançar do mouse funcionam no app inteiro, como num navegador. No teclado, Alt + seta\n\nO jeito de postar não mudou."
 }
