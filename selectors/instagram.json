@@ -1,5 +1,5 @@
 {
-  "versao": 13,
+  "versao": 14,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -951,6 +951,12 @@
         "profile photo (added|updated|changed)",
         "foto del perfil (agregada|actualizada)"
       ]
+    },
+    "threads": {
+      "_explicacao": "Depois de salvar o nome de usuário, o Instagram pode perguntar se troca também no Threads. 'texto' = como saber que é essa pergunta; 'nao' = o botão que troca só no Instagram. Nunca pôr Cancelar aqui: pode desfazer tudo.",
+      "janela": ["[role='dialog']:visible", "[role='alertdialog']:visible"],
+      "texto": "\\bthreads\\b",
+      "nao": "^(agora não|não|não, obrigad[oa]|pular|(somente|só|apenas)( no| o)? instagram|(trocar|mudar|alterar) (somente|só|apenas) (no |o )?instagram|não (trocar|mudar|alterar|atualizar).{0,30}|manter.{0,30}threads.{0,20}|not now|no|no thanks|skip|(only )?instagram only|only (on )?instagram|don.t (change|update).{0,30}|keep.{0,30}threads.{0,20}|ahora no|omitir|(solo|solamente)( en)? instagram)$"
     },
     "textos_salvo": [
       "perfil salvo",
