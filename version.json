@@ -1,6 +1,6 @@
 {
-  "version": "0.33.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.33.1/PostDark-0.33.1.zip",
-  "sha256": "74f7931243646175374749ca8ae1e1251ab1a3d6ce593d21a9796df9f60566f8",
-  "notes": "- Corrigido: o nome de usuário trocava no Instagram, mas o app dizia que não tinha trocado. Agora, depois de salvar, ele confere na própria conta qual nome ficou, mesmo se o navegador fechar no meio\n- Threads: se o Instagram perguntar se troca o nome lá também, o app responde que não e muda só o Instagram. Se não achar o botão, pede para você responder\n\nSe um perfil ficou com o nome antigo no app, abra a aba Perfil dele e clique em Ler de novo.\nO jeito de postar não mudou."
+  "version": "0.33.2",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.33.2/PostDark-0.33.2.zip",
+  "sha256": "7498309d36f91a9a61087de20f35118a01e72023155c400a876e87ff2dc369e9",
+  "notes": "- Trocou o nome de usuário? A anotação em Ajustes > Anotações e senhas agora acompanha sozinha, mesmo se você trocou pelo celular. O app reconhece a conta pelo número dela, que nunca muda\n- Se entrar outra conta no perfil, a anotação antiga não é tocada\n\nPara atualizar na hora, abra a aba Perfil e clique em Ler de novo.\nO jeito de postar não mudou."
 }
