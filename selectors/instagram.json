@@ -1,5 +1,5 @@
 {
-  "versao": 11,
+  "versao": 12,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -767,6 +767,23 @@
   },
   "editar_perfil": {
     "_explicacao": "Trocar foto, nome, nome de usuário e bio (app/editar_perfil.py). 'planos' = caminhos tentados em ordem: abre a url, clica em cada item de 'caminho', escreve no 'campo' e clica em 'salvar'. {usuario} vira o @ de agora. 'fica' = depois de salvar o campo continua na tela. 'dono' = nomes dos dados que o Instagram manda para a página. Textos são expressões.",
+    "link": {
+      "_explicacao": "Tirar o link da bio, por dentro da página logada. 'lista', 'unico', 'url' e 'id' = nomes dos dados que o Instagram manda; 'ficha' e 'conta' = endereços que só leem; 'tirar' = 1º jeito, com o número dos links em 'tirar_campo'; 'salvar' = 2º jeito, o Salvar do site, com todos os 'salvar_campos' e só 'salvar_vazio' em branco. 'esperar' e 'confirmar' = respostas em que o app para.",
+      "lista": ["bio_links"],
+      "unico": ["external_url"],
+      "url": ["url"],
+      "id": ["link_id", "id"],
+      "ficha": "/api/v1/accounts/edit/web_form_data/",
+      "ficha_dentro": "form_data",
+      "conta": "/api/v1/accounts/current_user/?edit=true",
+      "tirar": "/api/v1/accounts/remove_bio_links/",
+      "tirar_campo": "link_ids",
+      "salvar": "/api/v1/web/accounts/edit/",
+      "salvar_campos": ["first_name", "email", "username", "phone_number", "biography", "chaining_enabled"],
+      "salvar_vazio": "external_url",
+      "esperar": "feedback_required|wait a few minutes|please wait|rate_limit|try again later|tente novamente mais tarde",
+      "confirmar": "checkpoint_required|challenge_required|login_required|two_factor|reauth|consent_required"
+    },
     "dono": {
       "usuario": [
         "username"

@@ -1,6 +1,6 @@
 {
-  "version": "0.31.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.31.1/PostDark-0.31.1.zip",
-  "sha256": "026eae7617ef6514bc547a135b956e70c1054b758e6d50599c7266c0fcd20e36",
-  "notes": "- Corrigido: a atualização falhava com \"algum arquivo do app estava em uso\" quando o proxy do celular estava ligado\n\nNovidades da 0.31.0:\n- Nova aba Perfil, dentro de cada perfil: troque a foto, o nome, o nome de usuário e a bio do Instagram pelo app. Mostra como vai ficar e só aplica quando você confirma\n- Sugerir nomes: cria variações e mostra quais parecem livres (precisa de uma conta em Monitor > Contas que visitam)\n- Seguindo: tire quem você não quer mais seguir (até 10 por dia) e siga algumas contas de uma lista sua, por grupo (até 3 por dia em cada perfil)\n- Voltar como era: desfaz uma mudança do perfil\n\nNa primeira vez, comece trocando só a bio de uma conta. O jeito de postar não mudou."
+  "version": "0.32.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.32.0/PostDark-0.32.0.zip",
+  "sha256": "204204a039a9bca25d54d5534f27b1e2c081f3a5a9587de4ff343e2e80020fbe",
+  "notes": "- Nome de usuário: digite o que você quer e o app diz se está livre ou em uso. Se tiver dono, mostra parecidos que estão livres (precisa de uma conta em Monitor > Contas que visitam)\n- Tirar link: novo botão na aba Perfil, para tirar o link da bio. Tenta uma vez por clique e depois confere na conta\n- Stories em grupos: monte grupos que se alternam, um por dia. As fotos são sorteadas e nenhuma repete até usar todas. Quem usa uma lista continua igual\n- Stories: o app confere cada foto e só posta sem dados escondidos\n- Segundo plano: botão no alto de Perfis mostra quantos ainda abrem janela, e liga todos de uma vez. Também está em Escolher vários\n- Ao entrar numa conta, o app já lê foto, nome, bio, link e números\n\nTeste o Tirar link primeiro numa conta que você possa perder: ele ainda não foi provado numa conta real."
 }
