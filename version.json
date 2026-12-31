@@ -1,6 +1,6 @@
 {
-  "version": "0.28.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.28.0/PostDark-0.28.0.zip",
-  "sha256": "48bef9bb54edcb67f78f7f6e0cf3383417d84dd3a8bfca3e65ee6d8ee5ff618c",
-  "notes": "Novidade: o Proxy do celular ficou todo automático, aceita vários celulares, e a lista de Perfis está mais limpa.\n\n- Fechou um perfil, o IP troca. O próximo só abre com IP novo\n- Um IP usado não serve para outro perfil por 60 minutos a 2 horas (você escolhe em Proxies)\n- Depois da troca, o app testa a internet. Voltou lenta ou sem acesso, ele dá modo avião de novo\n- Pode ligar 2, 3 ou mais celulares: um perfil em cada um, com uma fila só. Se um parar, os outros continuam\n- Quem espera na fila do celular não perde o horário\n- Mais de 10 minutos sem internet: o app reinicia o celular, no máximo uma vez por hora. Deixe o celular sem senha na tela, ou desligue essa regra em Proxies\n- Proxies mostra cada celular, a fila, a internet, a bateria e o resumo do dia\n- Na lista de Perfis entrou a coluna Proxy e IP, aparecem só as contas conectadas e as views saíram (continuam na Análise)\n- Dentro do perfil, em Ajustes > Proxy e IP: quando ele abriu, fechou e o IP trocou, com o histórico de 30 dias\n\nO jeito de postar no Instagram não mudou."
+  "version": "0.28.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.28.1/PostDark-0.28.1.zip",
+  "sha256": "d1bffdf8d147d6907bb94834b35343f0ffaa6b999b263ef433931b37e9799c00",
+  "notes": "Proteção para a fila não parar quando um navegador trava.\n\n- O próximo perfil só abre quando o navegador anterior fechou de verdade\n- Travou na hora de fechar? Depois de 1 minuto o app fecha à força, só aquele navegador, e a fila continua\n- Um navegador em segundo plano que congela no meio do post também é fechado depois de alguns minutos. O post fica como falhou e os outros perfis seguem\n\nO jeito de postar não mudou."
 }
