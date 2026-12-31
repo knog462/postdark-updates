@@ -1,6 +1,6 @@
 {
-  "version": "0.31.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.31.0/PostDark-0.31.0.zip",
-  "sha256": "6444a5e073cd70a5a1366c4a4deee300cc2e1f335f8ea7c321628d4bfbaeed5f",
-  "notes": "- Nova aba Perfil, dentro de cada perfil: troque a foto, o nome, o nome de usuário e a bio do Instagram pelo app. Mostra como vai ficar e só aplica quando você confirma\n- Sugerir nomes: cria variações e mostra quais parecem livres (precisa de uma conta em Monitor > Contas que visitam)\n- Seguindo: tire quem você não quer mais seguir (até 10 por dia) e siga algumas contas de uma lista sua, por grupo (até 3 por dia em cada perfil)\n- Voltar como era: desfaz uma mudança do perfil\n\nNa primeira vez, comece trocando só a bio de uma conta. O jeito de postar não mudou."
+  "version": "0.31.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.31.1/PostDark-0.31.1.zip",
+  "sha256": "026eae7617ef6514bc547a135b956e70c1054b758e6d50599c7266c0fcd20e36",
+  "notes": "- Corrigido: a atualização falhava com \"algum arquivo do app estava em uso\" quando o proxy do celular estava ligado\n\nNovidades da 0.31.0:\n- Nova aba Perfil, dentro de cada perfil: troque a foto, o nome, o nome de usuário e a bio do Instagram pelo app. Mostra como vai ficar e só aplica quando você confirma\n- Sugerir nomes: cria variações e mostra quais parecem livres (precisa de uma conta em Monitor > Contas que visitam)\n- Seguindo: tire quem você não quer mais seguir (até 10 por dia) e siga algumas contas de uma lista sua, por grupo (até 3 por dia em cada perfil)\n- Voltar como era: desfaz uma mudança do perfil\n\nNa primeira vez, comece trocando só a bio de uma conta. O jeito de postar não mudou."
 }
