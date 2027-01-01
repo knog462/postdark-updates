@@ -1,6 +1,6 @@
 {
-  "version": "0.35.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.0/PostDark-0.35.0.zip",
-  "sha256": "39d9c88793d59de8661742739edaa943608a8ae53bcfa2eb94f12f605d504f81",
-  "notes": "- Mistura no Monitor: um conteúdo pode entrar só 1, 2 ou de 1 a 2 vezes por dia em cada perfil, e o outro completa o resto\n- Suas pastas no Monitor: adicione uma pasta do PC e o app usa esses vídeos primeiro\n- Grupos de legendas base: guarde vários e escolha qual está em uso em todos os perfis\n- Bot: cada número com a sua API, com o botão Trocar API\n- Stories: escolha 1 por dia, 2 por dia, um dia 2 e no outro 1, ou arraste cada imagem para o dia que quiser\n- Análise: escolha quantas vezes por dia e a que horas ler as views, e veja quanto cada conta ganhou desde a leitura anterior\n- App no iPhone: veja o que está acontecendo e receba avisos de problemas e de cada análise. Comece em Configurações > App no iPhone\n\nO jeito de postar não mudou."
+  "version": "0.35.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.1/PostDark-0.35.1.zip",
+  "sha256": "ecd6b92f03db9a61a6841052fe568e949e3adca0b230259370fad23ebe5d9a8c",
+  "notes": "- App no iPhone: os avisos agora chegam. Em alguns PCs o Windows não tinha o certificado da Apple e o PostDark parava antes de mandar\n- O botão Mandar um aviso de teste explica melhor quando algo dá errado\n\nNão precisa conectar o iPhone de novo. O jeito de postar não mudou."
 }
