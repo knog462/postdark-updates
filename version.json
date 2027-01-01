@@ -1,6 +1,6 @@
 {
-  "version": "0.35.2",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.2/PostDark-0.35.2.zip",
-  "sha256": "a512d8bcebc53c297b466c3fe44fa313702cda2637e954ccf8e0740d0d94c6bf",
-  "notes": "- App no iPhone: avisos mais rápidos. Post que falhou e análise pronta são avisados em segundos\n- Testar os avisos: veja no iPhone um exemplo de cada um dos 10 avisos, um por um ou todos de uma vez (Configurações > App no iPhone)\n- Tocar no aviso de um problema abre o que houve e o que fazer\n- Se o iPhone mudar de endereço, o aviso vai de novo sozinho\n\nDepois de atualizar, espere uns 2 minutos e abra o PostDark no iPhone uma vez. Não precisa conectar de novo. O jeito de postar não mudou."
+  "version": "0.36.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.36.0/PostDark-0.36.0.zip",
+  "sha256": "cbd6e06dd89914fbdf1703e3674e6c693a0f7cef121c9544034e7e1edc975659",
+  "notes": "- Monitor: agora também TikTok e Kwai, com as mesmas regras do Instagram. Um conteúdo pode misturar as três redes, e cada rede pode ter o seu mínimo de views\n- Vídeos do TikTok e do Kwai vêm sem marca d'água. Se só existir com marca, o app não baixa\n- Contas que visitam: separadas por rede, entrando por cookies, pelo navegador ou com Trazer de Perfis\n- Adicionar contas: cole links ou @ e veja na hora o que é novo, repetido ou já está em outro conteúdo\n- Perfis: busca maior, por nome ou @, em todos os grupos\n- Conta repetida no Instagram: o app não deixa a mesma conta entrar em dois perfis e mostra as que já estão repetidas\n- Navegador em segundo plano com as mesmas medidas da janela normal. A identidade dos perfis não mudou\n\nPara visitar, use uma conta só para isso, nunca uma em que você posta."
 }

@@ -1,5 +1,5 @@
 {
-  "versao": 14,
+  "versao": 15,
   "urls": {
     "home": "https://www.instagram.com/",
     "login": "https://www.instagram.com/accounts/login/"
@@ -450,6 +450,197 @@
       "fbcdn.net"
     ]
   },
+  "monitor_redes": {
+    "_explicacao": "TikTok e Kwai no Monitor (app/monitor_outras.py). 'listas' = nome das listas de vídeos nas respostas; os outros campos dizem onde está cada coisa dentro do vídeo, com ponto para entrar. 'fotos' = se existir, não é vídeo.",
+    "tiktok": {
+      "inicio": "https://www.tiktok.com/",
+      "entrar": "https://www.tiktok.com/login",
+      "url_conta": "https://www.tiktok.com/@{conta}",
+      "url_video": "https://www.tiktok.com/@{conta}/video/{numero}",
+      "site": [
+        "tiktok.com"
+      ],
+      "respostas": [
+        "/api/post/item_list"
+      ],
+      "json_na_pagina": [
+        "script#__UNIVERSAL_DATA_FOR_REHYDRATION__"
+      ],
+      "listas": [
+        "itemList"
+      ],
+      "codigo": [
+        "id"
+      ],
+      "views": [
+        "statsV2.playCount",
+        "stats.playCount"
+      ],
+      "likes": [
+        "statsV2.diggCount",
+        "stats.diggCount"
+      ],
+      "data": [
+        "createTime"
+      ],
+      "dono": [
+        "author.uniqueId"
+      ],
+      "capa": [
+        "video.cover",
+        "video.originCover"
+      ],
+      "fotos": [
+        "imagePost"
+      ],
+      "video": [
+        "video.playAddr"
+      ],
+      "item": [
+        "itemStruct"
+      ],
+      "tem_mais": [
+        "hasMore"
+      ],
+      "fim": [],
+      "captcha": [
+        "#captcha-verify-container-main-page",
+        ".captcha-verify-container",
+        "#captcha_container",
+        "[class*='captcha_verify_container']",
+        "[id*='captcha-verify']"
+      ],
+      "nao_logado": [
+        "#header-login-button",
+        "[data-e2e='top-login-button']"
+      ],
+      "carregou": [
+        "a[data-e2e='nav-profile']",
+        "[data-e2e='nav-foryou']"
+      ],
+      "cookies_do_login": [
+        "sessionid",
+        "sessionid_ss",
+        "sid_tt"
+      ],
+      "com_marca": [
+        "watermark",
+        "playwm"
+      ],
+      "sem_marca": [
+        "nowatermark",
+        "no_watermark"
+      ],
+      "site_dos_arquivos": [
+        "tiktok.com",
+        "tiktokcdn.com",
+        "tiktokcdn-us.com",
+        "tiktokcdn-eu.com",
+        "tiktokv.com",
+        "tiktokv.us",
+        "ibyteimg.com",
+        "byteoversea.com",
+        "muscdn.com"
+      ]
+    },
+    "kwai": {
+      "inicio": "https://www.kwai.com/",
+      "entrar": "https://www.kwai.com/",
+      "url_conta": "https://www.kwai.com/@{conta}",
+      "url_video": "https://www.kwai.com/@{conta}/video/{numero}",
+      "site": [
+        "kwai.com"
+      ],
+      "respostas": [
+        "/pc/feed/profile"
+      ],
+      "script_na_pagina": [
+        "window.__NUXT__="
+      ],
+      "listas": [
+        "feeds",
+        "photoList"
+      ],
+      "codigo": [
+        "photo_id_str"
+      ],
+      "views": [
+        "view_count"
+      ],
+      "likes": [
+        "like_count"
+      ],
+      "data": [
+        "timestamp"
+      ],
+      "dono": [
+        "kwai_id"
+      ],
+      "capa": [
+        "cover_first_frame_urls.0.url",
+        "cover_thumbnail_urls.0.url"
+      ],
+      "fotos": [
+        "photoExtInfo.atlas",
+        "ext_params.atlas"
+      ],
+      "video": [
+        "main_mv_urls.0.url",
+        "main_mv_urls.1.url",
+        "main_mv_urls.2.url"
+      ],
+      "tem_mais": [
+        "cursor",
+        "data.0.feedsData.cursor"
+      ],
+      "fim": [
+        "no_more",
+        "-1"
+      ],
+      "lista_que_rola": [
+        "div.content"
+      ],
+      "outros_jeitos": [
+        "Mozilla/5.0 (Linux; Android 14; SM-S911B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36",
+        ""
+      ],
+      "captcha": [
+        "iframe[src*='captcha']",
+        "[class*='captcha-container']",
+        "[id*='captcha']"
+      ],
+      "nao_logado": [
+        "text=/^\\s*(Fazer login|Log in|Login|Iniciar sesi[oó]n)\\s*$/i"
+      ],
+      "carregou": [
+        "div.content",
+        "a[href*='/@']"
+      ],
+      "cookies_do_login": [
+        "userId",
+        "user_id",
+        "kwaipro.pwa_st",
+        "passToken"
+      ],
+      "com_marca": [
+        "watermark",
+        "wmark"
+      ],
+      "sem_marca": [
+        "nowatermark",
+        "no_watermark",
+        "nomark"
+      ],
+      "site_dos_arquivos": [
+        "kwai.net",
+        "kwai.com",
+        "kwimgs.com",
+        "kwaicdn.com",
+        "yximgs.com",
+        "ap4r.com"
+      ]
+    }
+  },
   "redes": {
     "_explicacao": "Onde ler o nome, o @ e a foto da conta conectada em cada rede (o app só olha). 'conta' = página da própria conta; 'dados' = onde o site guarda quem está conectado; 'link_da_conta' = o botão do menu que leva à própria conta; 'titulo' = o nome dentro do título da página. 'enviando' = o aviso de que o vídeo ainda está subindo (o app espera antes do clique final); 'sucesso' = textos de confirmação (expressões); 'sucesso_sozinho' = o texto só vale se estiver sozinho; 'link_post' e 'link_do_codigo' = de onde sai o link do vídeo.",
     "facebook": {
@@ -664,6 +855,10 @@
         "a[href*='accounts.google.com/ServiceLogin']"
       ],
       "caiu_texto": "(sua conta foi (encerrada|desativada)|your account has been (terminated|disabled))"
+    },
+    "kwai": {
+      "existe": "\\(@{usuario}\\)",
+      "nao_existe": "^Aqui Geral Brilha$"
     }
   },
   "entrar": {
@@ -769,17 +964,33 @@
     "_explicacao": "Trocar foto, nome, nome de usuário e bio (app/editar_perfil.py). 'planos' = caminhos tentados em ordem: abre a url, clica em cada item de 'caminho', escreve no 'campo' e clica em 'salvar'. {usuario} vira o @ de agora. 'fica' = depois de salvar o campo continua na tela. 'dono' = nomes dos dados que o Instagram manda para a página. Textos são expressões.",
     "link": {
       "_explicacao": "Tirar o link da bio, por dentro da página logada. 'lista', 'unico', 'url' e 'id' = nomes dos dados que o Instagram manda; 'ficha' e 'conta' = endereços que só leem; 'tirar' = 1º jeito, com o número dos links em 'tirar_campo'; 'salvar' = 2º jeito, o Salvar do site, com todos os 'salvar_campos' e só 'salvar_vazio' em branco. 'esperar' e 'confirmar' = respostas em que o app para.",
-      "lista": ["bio_links"],
-      "unico": ["external_url"],
-      "url": ["url"],
-      "id": ["link_id", "id"],
+      "lista": [
+        "bio_links"
+      ],
+      "unico": [
+        "external_url"
+      ],
+      "url": [
+        "url"
+      ],
+      "id": [
+        "link_id",
+        "id"
+      ],
       "ficha": "/api/v1/accounts/edit/web_form_data/",
       "ficha_dentro": "form_data",
       "conta": "/api/v1/accounts/current_user/?edit=true",
       "tirar": "/api/v1/accounts/remove_bio_links/",
       "tirar_campo": "link_ids",
       "salvar": "/api/v1/web/accounts/edit/",
-      "salvar_campos": ["first_name", "email", "username", "phone_number", "biography", "chaining_enabled"],
+      "salvar_campos": [
+        "first_name",
+        "email",
+        "username",
+        "phone_number",
+        "biography",
+        "chaining_enabled"
+      ],
       "salvar_vazio": "external_url",
       "esperar": "feedback_required|wait a few minutes|please wait|rate_limit|try again later|tente novamente mais tarde",
       "confirmar": "checkpoint_required|challenge_required|login_required|two_factor|reauth|consent_required"
@@ -954,7 +1165,10 @@
     },
     "threads": {
       "_explicacao": "Depois de salvar o nome de usuário, o Instagram pode perguntar se troca também no Threads. 'texto' = como saber que é essa pergunta; 'nao' = o botão que troca só no Instagram. Nunca pôr Cancelar aqui: pode desfazer tudo.",
-      "janela": ["[role='dialog']:visible", "[role='alertdialog']:visible"],
+      "janela": [
+        "[role='dialog']:visible",
+        "[role='alertdialog']:visible"
+      ],
       "texto": "\\bthreads\\b",
       "nao": "^(agora não|não|não, obrigad[oa]|pular|(somente|só|apenas)( no| o)? instagram|(trocar|mudar|alterar) (somente|só|apenas) (no |o )?instagram|não (trocar|mudar|alterar|atualizar).{0,30}|manter.{0,30}threads.{0,20}|not now|no|no thanks|skip|(only )?instagram only|only (on )?instagram|don.t (change|update).{0,30}|keep.{0,30}threads.{0,20}|ahora no|omitir|(solo|solamente)( en)? instagram)$"
     },
