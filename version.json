@@ -1,6 +1,6 @@
 {
-  "version": "0.35.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.1/PostDark-0.35.1.zip",
-  "sha256": "ecd6b92f03db9a61a6841052fe568e949e3adca0b230259370fad23ebe5d9a8c",
-  "notes": "- App no iPhone: os avisos agora chegam. Em alguns PCs o Windows não tinha o certificado da Apple e o PostDark parava antes de mandar\n- O botão Mandar um aviso de teste explica melhor quando algo dá errado\n\nNão precisa conectar o iPhone de novo. O jeito de postar não mudou."
+  "version": "0.35.2",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.2/PostDark-0.35.2.zip",
+  "sha256": "a512d8bcebc53c297b466c3fe44fa313702cda2637e954ccf8e0740d0d94c6bf",
+  "notes": "- App no iPhone: avisos mais rápidos. Post que falhou e análise pronta são avisados em segundos\n- Testar os avisos: veja no iPhone um exemplo de cada um dos 10 avisos, um por um ou todos de uma vez (Configurações > App no iPhone)\n- Tocar no aviso de um problema abre o que houve e o que fazer\n- Se o iPhone mudar de endereço, o aviso vai de novo sozinho\n\nDepois de atualizar, espere uns 2 minutos e abra o PostDark no iPhone uma vez. Não precisa conectar de novo. O jeito de postar não mudou."
 }
