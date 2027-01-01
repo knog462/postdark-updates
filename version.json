@@ -1,6 +1,6 @@
 {
-  "version": "0.34.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.34.0/PostDark-0.34.0.zip",
-  "sha256": "8d61c00d5c0c4cc3844b56201f5a1e06115222186127c8fc9eea1c510057655e",
-  "notes": "- Monitor novo, tudo numa página só: no alto o que está acontecendo e o que precisa de você (botão Resolver), à esquerda os conteúdos, à direita Vídeos, Contas e Regras do conteúdo aberto\n- Quantidade automática: o app soma os posts por dia dos perfis do grupo, deixa esses vídeos prontos e guarda o resto. Conforme os perfis postam, ele baixa os próximos dos guardados sozinho\n- Cada conteúdo mostra para quantos dias ainda há vídeo guardado\n- O vídeo do Monitor vai para a Lixeira do Windows um dia depois de postado e não é baixado de novo. Quer mudar? Monitor > Ajustes\n- Novo conteúdo numa folha só. Contas que visitam, hora, pasta e apagar ficam em Ajustes do Monitor\n- Nos vídeos do perfil, o aviso \"No bot\" virou Esperando a vez, Editando agora ou Deu erro no bot\n\nO jeito de postar não mudou."
+  "version": "0.35.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.35.0/PostDark-0.35.0.zip",
+  "sha256": "39d9c88793d59de8661742739edaa943608a8ae53bcfa2eb94f12f605d504f81",
+  "notes": "- Mistura no Monitor: um conteúdo pode entrar só 1, 2 ou de 1 a 2 vezes por dia em cada perfil, e o outro completa o resto\n- Suas pastas no Monitor: adicione uma pasta do PC e o app usa esses vídeos primeiro\n- Grupos de legendas base: guarde vários e escolha qual está em uso em todos os perfis\n- Bot: cada número com a sua API, com o botão Trocar API\n- Stories: escolha 1 por dia, 2 por dia, um dia 2 e no outro 1, ou arraste cada imagem para o dia que quiser\n- Análise: escolha quantas vezes por dia e a que horas ler as views, e veja quanto cada conta ganhou desde a leitura anterior\n- App no iPhone: veja o que está acontecendo e receba avisos de problemas e de cada análise. Comece em Configurações > App no iPhone\n\nO jeito de postar não mudou."
 }
