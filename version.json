@@ -1,6 +1,6 @@
 {
-  "version": "0.41.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.41.0/PostDark-0.41.0.zip",
-  "sha256": "ef04c58600d22f40342fd48c9cab0ee83a1c02c84250dce8f20996b30357bccf",
-  "notes": "NavDark: o celular fica sabendo se a conta entrou, se o site pediu verificação, se não entrou ou se o login caiu.\nNavDark: login novo de uma conta que já está no app vira Atualizar o login, com o perfil já escolhido. Proxy, identidade, fila e horários continuam.\nNavDark: a chave de 2 etapas vem junto, e o código de 6 números aparece em Anotações e senhas, com Copiar.\nEntrar com cookies agora anota o usuário sozinho. Senha e 2FA também, se você preencher ou colar usuario|senha|chave|cookies."
+  "version": "0.41.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.41.1/PostDark-0.41.1.zip",
+  "sha256": "a4cbc5a441ac612d9a013679bb9c0fd76e9e0af46ba7c2b98b20eb2814105440",
+  "notes": "A janela Novo perfil abre no meio e inteira na tela. Vale também para Conectar o Instagram e para as contas que visitam, no Monitor."
 }
