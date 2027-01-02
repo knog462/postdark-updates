@@ -1,6 +1,6 @@
 {
-  "version": "0.38.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.38.0/PostDark-0.38.0.zip",
-  "sha256": "05c6e6f1b4d4d21de72cc742ba2b01cd69b69c79486195197bff36311cdf9409",
-  "notes": "- Duplas (Monitor > conteúdo > Duplas): de duas em duas, as contas postam os mesmos vídeos do dia, em horários trocados. Com 10 contas e 5 posts por dia, 25 vídeos fazem 50 posts\n- O mesmo vídeo nunca sai junto nas duas contas e nunca se repete na mesma conta\n- Cada conta da dupla tem um template diferente, que fica fixo, e a headline muda quando o vídeo é o mesmo\n- Ver como fica mostra o mesmo vídeo nas duas contas. Trocar contas muda quem faz par com quem\n- Regras por rede: Instagram, TikTok e Kwai, cada um com o seu mínimo: só views, só curtidas, um dos dois ou os dois\n\nDica: comece as duplas com um grupo de 2 contas e compare as views por alguns dias."
+  "version": "0.39.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.39.0/PostDark-0.39.0.zip",
+  "sha256": "cccdcacff6ceb79f0b5ec4b71b002a9cde2908bf2d594b239ed4bf49716c2302",
+  "notes": ""
 }
