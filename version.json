@@ -1,6 +1,6 @@
 {
-  "version": "0.36.0",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.36.0/PostDark-0.36.0.zip",
-  "sha256": "cbd6e06dd89914fbdf1703e3674e6c693a0f7cef121c9544034e7e1edc975659",
-  "notes": "- Monitor: agora também TikTok e Kwai, com as mesmas regras do Instagram. Um conteúdo pode misturar as três redes, e cada rede pode ter o seu mínimo de views\n- Vídeos do TikTok e do Kwai vêm sem marca d'água. Se só existir com marca, o app não baixa\n- Contas que visitam: separadas por rede, entrando por cookies, pelo navegador ou com Trazer de Perfis\n- Adicionar contas: cole links ou @ e veja na hora o que é novo, repetido ou já está em outro conteúdo\n- Perfis: busca maior, por nome ou @, em todos os grupos\n- Conta repetida no Instagram: o app não deixa a mesma conta entrar em dois perfis e mostra as que já estão repetidas\n- Navegador em segundo plano com as mesmas medidas da janela normal. A identidade dos perfis não mudou\n\nPara visitar, use uma conta só para isso, nunca uma em que você posta."
+  "version": "0.36.1",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.36.1/PostDark-0.36.1.zip",
+  "sha256": "c3a208f43c6d33e50032a8975783347991869bd225587a4004f0426806f1a301",
+  "notes": "Corrige o erro que impedia o app de abrir depois de atualizar para a 0.36.0. Nada foi perdido: perfis, contas e vídeos continuam iguais."
 }
