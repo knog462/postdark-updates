@@ -1,6 +1,6 @@
 {
-  "version": "0.36.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.36.1/PostDark-0.36.1.zip",
-  "sha256": "c3a208f43c6d33e50032a8975783347991869bd225587a4004f0426806f1a301",
-  "notes": "Corrige o erro que impedia o app de abrir depois de atualizar para a 0.36.0. Nada foi perdido: perfis, contas e vídeos continuam iguais."
+  "version": "0.37.0",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.37.0/PostDark-0.37.0.zip",
+  "sha256": "c9569b7f79d572a82f0eafd15589fca8bb3dc49401d49b741ce687b7bbaf191f",
+  "notes": "- Monitor: a busca lê só o que falta e pula as contas lidas nas últimas 12 horas. Buscar em todas lê tudo de novo\n- Até 3 contas que visitam trabalham juntas, somando Instagram, TikTok e Kwai, cada uma num perfil diferente. Os posts continuam na frente\n- Conta colada durante a busca entra nela, sem recomeçar\n- Leitura que parou no meio fica guardada e não volta ao começo sozinha. Para o que faltou: três pontinhos, Ler o resto do perfil\n- Buscar todo dia: agora em várias horas. A tela mostra a próxima busca e quem está lendo o quê\n- Perfis: Quanto tempo leva? (o reloginho no alto) calcula cada rodada de posts e quantos perfis cabem nos seus horários\n\nDica: com várias contas visitando juntas, é mais seguro cada uma ter o seu proxy."
 }
