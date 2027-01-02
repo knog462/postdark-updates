@@ -1,6 +1,6 @@
 {
-  "version": "0.40.1",
-  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.40.1/PostDark-0.40.1.zip",
-  "sha256": "6075c151228218cec54ca36853625a07affdd64bef1b25f730dca280890898fb",
-  "notes": ""
+  "version": "0.40.2",
+  "url": "https://github.com/knog462/postdark-updates/releases/download/v0.40.2/PostDark-0.40.2.zip",
+  "sha256": "3d9d26256fcfecde5af1e234cb0e79555d87b52f753fa6cc180e0271f8be9b77",
+  "notes": "Templates: o fundo Vídeo borrado agora é uma imagem parada, sorteada de cada vídeo. O processador trabalha menos.\nTemplates: novo fundo Capa do perfil. Cada perfil entra com a capa dele.\nNos dois fundos dá para ajustar o quanto escurece e o quanto borra.\nSorteio: cada perfil fica com um template até o fim, repartidos por igual entre os do grupo.\nDuplas: o template não muda mais, só a headline é diferente no mesmo vídeo.\nPara repartir os templates de novo entre todos: Templates > Para onde vai > Sortear de novo."
 }
